@@ -5,7 +5,9 @@ function page_header(string $title, array $opts = []): void {
     global $pdo;
     $user = $_SESSION['user'] ?? null;
     $here = basename($_SERVER['SCRIPT_NAME']);
-    $unread = $user ? unread_logs($pdo, $user) : [];
+    $public_pages = ['index.php', 'login.php', 'Login.php', 'signup.php', 'business_signup.php', 'employee_signup.php', 'business_public.php'];
+    $show_sidebar = $user && !in_array($here, $public_pages, true);
+    $unread = $show_sidebar ? unread_logs($pdo, $user) : [];
     ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -17,8 +19,8 @@ function page_header(string $title, array $opts = []): void {
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/style.css">
 </head>
-<body class="<?php echo $user ? 'app' : 'public'; ?>">
-<?php if ($user):
+<body class="<?php echo $show_sidebar ? 'app' : 'public'; ?>">
+<?php if ($show_sidebar):
     $role = $user['role'];
     $link = function (string $page, string $label, bool $active, string $extra = '') {
         echo '<a href="' . h($page) . '"' . ($active ? ' class="on" aria-current="page"' : '') . '>' . h($label) . $extra . '</a>';
@@ -34,13 +36,15 @@ function page_header(string $title, array $opts = []): void {
         <nav>
             <?php if ($role === 'CEO') {
                 $link('ceo_dashboard.php', 'CEO instruct', $here === 'ceo_dashboard.php' && $tab !== 'status');
-                $link('ceo_dashboard.php?tab=status', 'Status', $here === 'ceo_dashboard.php' && $tab === 'status');
+                $link('ceo_analytics.php', 'Status & Financials', $here === 'ceo_analytics.php');
+                $link('ceo_comms.php', 'Comms & Budgets', $here === 'ceo_comms.php');
                 echo '<p>Branch workspace</p>';
             }
             $link(url('dashboard.php'), 'Branch dashboard', $here === 'dashboard.php');
             $link(url('inventory.php'), 'Inventory and low stock', $here === 'inventory.php');
             if ($role !== 'Staff') {
                 $link(url('purchase_orders.php'), 'Purchase orders', $here === 'purchase_orders.php');
+                $link(url('b2b_orders.php'), 'B2B orders', $here === 'b2b_orders.php');
             }
             $link(url('shipments.php'), 'Incoming shipments', $here === 'shipments.php');
             if ($role === 'Staff') {
@@ -48,6 +52,16 @@ function page_header(string $title, array $opts = []): void {
             } else {
                 $link(url('suppliers.php'), 'Suppliers', $here === 'suppliers.php');
                 $link(url('transactions.php'), 'Transactions and billing', $here === 'transactions.php');
+            }
+            if ($role === 'Manager' || $role === 'CEO') {
+                $link(url('manager_tasks.php'), 'Assign tasks', $here === 'manager_tasks.php');
+                $link(url('manager_ceo.php'), 'Main (CEO) & Budget', $here === 'manager_ceo.php');
+                $link(url('manager_requests.php'), 'Staff requests', $here === 'manager_requests.php');
+                $link(url('manager_chat.php'), 'Manager chat', $here === 'manager_chat.php');
+            }
+            if ($role === 'Staff') {
+                $link('staff_tasks.php', 'Task Assigned', $here === 'staff_tasks.php');
+                $link('staff_requests.php', 'Requests', $here === 'staff_requests.php');
             }
             $link('activity_log.php', 'Activity log', $here === 'activity_log.php',
                 ' <b id="badge" class="badge"' . ($unread ? '' : ' hidden') . '>' . count($unread) . '</b>');

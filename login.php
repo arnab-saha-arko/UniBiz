@@ -1,6 +1,11 @@
 <?php
 require_once 'includes/app.php';
 
+if (isset($_SESSION['user'])) {
+    header('Location: ' . ($_SESSION['user']['role'] === 'CEO' ? 'ceo_dashboard.php' : 'dashboard.php'));
+    exit;
+}
+
 $error = '';
 $bin = trim($_POST['bin_no'] ?? '');
 $type = ($_POST['login_type'] ?? 'main') === 'regional' ? 'regional' : 'main';

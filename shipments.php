@@ -11,7 +11,15 @@ $error = '';
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && $role === 'Staff') {
     $action = $_POST['action'] ?? '';
 
-    if ($action === 'confirm_receipt') {
+    if ($action === 'mark_in_transit') {
+        $tracking_no = trim($_POST['tracking_no'] ?? '');
+        $upd = $pdo->prepare("UPDATE shipment SET status = 'In-Transit' WHERE tracking_no = ? AND branch_id = ? AND status = 'Pending Dispatch'");
+        $upd->execute([$tracking_no, $branch_id]);
+        if ($upd->rowCount() > 0) {
+            log_activity($pdo, $branch_id, $employee_id, "Marked shipment $tracking_no as In-Transit.");
+            $message = "Shipment '$tracking_no' is now In-Transit.";
+        }
+    } elseif ($action === 'confirm_receipt') {
         $tracking_no = trim($_POST['tracking_no'] ?? '');
 
         try {
@@ -114,7 +122,7 @@ page_header('Incoming shipments', ['switch' => true]);
             <th>Quantity</th>
             <th>Status</th>
             <th>ETA</th>
-            <?php if ($role === 'Staff'): ?>
+<?php if ($role === 'Staff'): ?>
                 <th>Action</th>
             <?php endif; ?>
         </tr>
@@ -141,7 +149,15 @@ page_header('Incoming shipments', ['switch' => true]);
                     </td>
                     <?php if ($role === 'Staff'): ?>
                         <td>
-                            <form method="POST" action="<?php echo url('shipments.php'); ?>" style="margin:0;">
+                            <?php if ($sh['status'] === 'Pending Dispatch'): ?>
+                                <form method="POST" action="<?php echo url('shipments.php'); ?>" style="display:inline;margin-right:4px;">
+                                    <?php echo csrf_field(); ?>
+                                    <input type="hidden" name="action" value="mark_in_transit">
+                                    <input type="hidden" name="tracking_no" value="<?php echo htmlspecialchars($sh['tracking_no']); ?>">
+                                    <button type="submit">Mark In-Transit</button>
+                                </form>
+                            <?php endif; ?>
+                            <form method="POST" action="<?php echo url('shipments.php'); ?>" style="display:inline;margin:0;">
                                 <?php echo csrf_field(); ?>
                                 <input type="hidden" name="action" value="confirm_receipt">
                                 <input type="hidden" name="tracking_no" value="<?php echo htmlspecialchars($sh['tracking_no']); ?>">

@@ -1,6 +1,11 @@
 <?php
 require_once 'includes/app.php';
 
+if (isset($_SESSION['user'])) {
+    header('Location: ' . ($_SESSION['user']['role'] === 'CEO' ? 'ceo_dashboard.php' : 'dashboard.php'));
+    exit;
+}
+
 $tab = ($_GET['tab'] ?? 'main') === 'regional' ? 'regional' : 'main';
 $error = '';
 $done = '';

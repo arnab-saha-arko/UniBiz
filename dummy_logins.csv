@@ -1,0 +1,791 @@
+business_id,business_name,business_type,business_role,bin_no,branch_id,branch_name,branch_location,employee_id,employee_name,role,login_mode,password,staff_join_code
+4,Meghna Fashion Network,Retail,Receiver,100004,5,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1001,Shakib Roy,CEO,Main (CEO),eOspU61A,SCOXMXyv
+4,Meghna Fashion Network,Retail,Receiver,100004,5,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1002,Nadia Chowdhury,Manager,Regional,TuvnCkXx,SCOXMXyv
+4,Meghna Fashion Network,Retail,Receiver,100004,5,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1003,Tania Roy,Staff,Regional,0V21dDGq,SCOXMXyv
+4,Meghna Fashion Network,Retail,Receiver,100004,5,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1004,Rifat Alam,Staff,Regional,JVqeXLUF,SCOXMXyv
+5,Padma Resorts Co.,Hospitality,Supplier,100005,6,Motijheel Main Branch,"Motijheel, Dhaka",1005,Kamrul Rahman,CEO,Main (CEO),iauxrxDm,SCcsNFfb
+5,Padma Resorts Co.,Hospitality,Supplier,100005,6,Motijheel Main Branch,"Motijheel, Dhaka",1006,Anika Haque,Manager,Regional,lDobRqNK,SCcsNFfb
+5,Padma Resorts Co.,Hospitality,Supplier,100005,6,Motijheel Main Branch,"Motijheel, Dhaka",1007,Tarek Khan,Staff,Regional,wOoWtAPB,SCcsNFfb
+5,Padma Resorts Co.,Hospitality,Supplier,100005,6,Motijheel Main Branch,"Motijheel, Dhaka",1008,Sadia Karim,Staff,Regional,SA6oJzO1,SCcsNFfb
+5,Padma Resorts Co.,Hospitality,Supplier,100005,7,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1009,Mahmud Haque,Manager,Regional,iYskysp1,SCcsNFfb
+5,Padma Resorts Co.,Hospitality,Supplier,100005,7,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1010,Mahmud Roy,Staff,Regional,yQYlgnza,SCcsNFfb
+5,Padma Resorts Co.,Hospitality,Supplier,100005,7,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1011,Fatin Hossain,Staff,Regional,aPnJqyOH,SCcsNFfb
+5,Padma Resorts Co.,Hospitality,Supplier,100005,8,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1012,Rifat Karim,Manager,Regional,2Y4Gtmfk,SCcsNFfb
+5,Padma Resorts Co.,Hospitality,Supplier,100005,8,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1013,Jubayer Siddiqui,Staff,Regional,x1RlJ5Fm,SCcsNFfb
+5,Padma Resorts Co.,Hospitality,Supplier,100005,8,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1014,Shakib Hasan,Staff,Regional,mlougDjS,SCcsNFfb
+6,Jamuna Resorts Network,Factory,Both,100006,9,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1015,Sharmin Bhuiyan,CEO,Main (CEO),l8n6O47n,SCpYN61C
+6,Jamuna Resorts Network,Factory,Both,100006,9,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1016,Sabina Das,Manager,Regional,QX0xKsUU,SCpYN61C
+6,Jamuna Resorts Network,Factory,Both,100006,9,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1017,Mahmud Alam,Staff,Regional,NJlfci2q,SCpYN61C
+6,Jamuna Resorts Network,Factory,Both,100006,9,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1018,Rifat Bhuiyan,Staff,Regional,sk2N3d4k,SCpYN61C
+7,Crescent Exports Network,Retail,Receiver,100007,10,Savar Main Branch,"Savar, Dhaka",1019,Mehedi Haque,CEO,Main (CEO),wepCBuTz,SCXjENwL
+7,Crescent Exports Network,Retail,Receiver,100007,10,Savar Main Branch,"Savar, Dhaka",1020,Sajid Khan,Manager,Regional,7CzErwKP,SCXjENwL
+7,Crescent Exports Network,Retail,Receiver,100007,10,Savar Main Branch,"Savar, Dhaka",1021,Fatin Islam,Staff,Regional,4BBOmV7a,SCXjENwL
+7,Crescent Exports Network,Retail,Receiver,100007,10,Savar Main Branch,"Savar, Dhaka",1022,Shamin Mahmud,Staff,Regional,6sNXyX3t,SCXjENwL
+7,Crescent Exports Network,Retail,Receiver,100007,11,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1023,Anika Islam,Manager,Regional,wIAy50Sc,SCXjENwL
+7,Crescent Exports Network,Retail,Receiver,100007,11,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1024,Sadia Bhuiyan,Staff,Regional,vJ8J3aXP,SCXjENwL
+7,Crescent Exports Network,Retail,Receiver,100007,11,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1025,Sadia Rahman,Staff,Regional,ggIkpQhK,SCXjENwL
+8,Meghna Motors Ltd.,Hospitality,Supplier,100008,12,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1026,Sadia Bhuiyan,CEO,Main (CEO),5FE2HA69,SCFRTkvQ
+8,Meghna Motors Ltd.,Hospitality,Supplier,100008,12,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1027,Sharmin Mahmud,Manager,Regional,CSPG591O,SCFRTkvQ
+8,Meghna Motors Ltd.,Hospitality,Supplier,100008,12,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1028,Hasib Alam,Staff,Regional,xEZt7IjN,SCFRTkvQ
+8,Meghna Motors Ltd.,Hospitality,Supplier,100008,12,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1029,Fariha Alam,Staff,Regional,98nM816D,SCFRTkvQ
+8,Meghna Motors Ltd.,Hospitality,Supplier,100008,13,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1030,Maliha Alam,Manager,Regional,gQJZYKHF,SCFRTkvQ
+8,Meghna Motors Ltd.,Hospitality,Supplier,100008,13,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1031,Anika Das,Staff,Regional,e1grhuV1,SCFRTkvQ
+8,Meghna Motors Ltd.,Hospitality,Supplier,100008,13,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1032,Tarek Akter,Staff,Regional,BIoxcrbA,SCFRTkvQ
+8,Meghna Motors Ltd.,Hospitality,Supplier,100008,14,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1033,Shuvo Uddin,Manager,Regional,yr9AjUAQ,SCFRTkvQ
+8,Meghna Motors Ltd.,Hospitality,Supplier,100008,14,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1034,Jubayer Mahmud,Staff,Regional,xsE96Byk,SCFRTkvQ
+8,Meghna Motors Ltd.,Hospitality,Supplier,100008,14,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1035,Shakib Sarker,Staff,Regional,iKpaLgiW,SCFRTkvQ
+9,Summit Motors Network,Factory,Both,100009,15,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1036,Sajid Talukder,CEO,Main (CEO),MZy3f4D3,SCCdSIUy
+9,Summit Motors Network,Factory,Both,100009,15,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1037,Sharmin Das,Manager,Regional,sp8Jz53f,SCCdSIUy
+9,Summit Motors Network,Factory,Both,100009,15,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1038,Tania Roy,Staff,Regional,IekKM4o8,SCCdSIUy
+9,Summit Motors Network,Factory,Both,100009,15,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1039,Tania Rahman,Staff,Regional,ffmlAJRe,SCCdSIUy
+10,Prime Exports Holdings,Retail,Receiver,100010,16,Banani Main Branch,"Banani, Dhaka",1040,Tania Haque,CEO,Main (CEO),OpblYdQM,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,16,Banani Main Branch,"Banani, Dhaka",1041,Nabila Jahan,Manager,Regional,65oQPhsm,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,16,Banani Main Branch,"Banani, Dhaka",1042,Sharmin Ahmed,Staff,Regional,mUgDFoeX,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,16,Banani Main Branch,"Banani, Dhaka",1043,Shakib Ahmed,Staff,Regional,ODWt9txI,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,17,Agrabad Branch 2,"Agrabad, Chattogram",1044,Zarin Karim,Manager,Regional,ZzGaK6oF,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,17,Agrabad Branch 2,"Agrabad, Chattogram",1045,Tanvir Talukder,Staff,Regional,FWMPaOqN,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,17,Agrabad Branch 2,"Agrabad, Chattogram",1046,Fahim Jahan,Staff,Regional,IN2ZOFJR,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,18,Shaheb Bazar Branch 3,"Shaheb Bazar, Rajshahi",1047,Shamin Karim,Manager,Regional,ByDVP975,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,18,Shaheb Bazar Branch 3,"Shaheb Bazar, Rajshahi",1048,Fariha Das,Staff,Regional,Jz6qtwJ3,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,18,Shaheb Bazar Branch 3,"Shaheb Bazar, Rajshahi",1049,Sumaiya Khan,Staff,Regional,hSvBWS4T,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,19,Nasirabad Branch 4,"Nasirabad, Chattogram",1050,Anika Mahmud,Manager,Regional,x5WeKL5m,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,19,Nasirabad Branch 4,"Nasirabad, Chattogram",1051,Arman Uddin,Staff,Regional,iJHfOkgE,SCkgSfD3
+10,Prime Exports Holdings,Retail,Receiver,100010,19,Nasirabad Branch 4,"Nasirabad, Chattogram",1052,Anika Jahan,Staff,Regional,UTAVMWCG,SCkgSfD3
+11,Northern Hardware Group,Hospitality,Supplier,100011,20,Uttara Sector-7 Main Branch,"Uttara Sector-7, Dhaka",1053,Lamia Sarker,CEO,Main (CEO),GdTqHIIq,SCCk1Hd7
+11,Northern Hardware Group,Hospitality,Supplier,100011,20,Uttara Sector-7 Main Branch,"Uttara Sector-7, Dhaka",1054,Fahim Das,Manager,Regional,ImY80oYn,SCCk1Hd7
+11,Northern Hardware Group,Hospitality,Supplier,100011,20,Uttara Sector-7 Main Branch,"Uttara Sector-7, Dhaka",1055,Tasnim Khan,Staff,Regional,sCq8ouVM,SCCk1Hd7
+11,Northern Hardware Group,Hospitality,Supplier,100011,20,Uttara Sector-7 Main Branch,"Uttara Sector-7, Dhaka",1056,Rafiq Hossain,Staff,Regional,l3ncjHAW,SCCk1Hd7
+12,Vertex Electronics Ltd.,Factory,Both,100012,21,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1057,Mahmud Talukder,CEO,Main (CEO),xuQPBHvV,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,21,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1058,Jubayer Alam,Manager,Regional,rxcWvr1r,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,21,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1059,Shakib Mahmud,Staff,Regional,gGqSgbl1,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,21,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1060,Maliha Hossain,Staff,Regional,bmx9axTM,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,22,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1061,Kamrul Chowdhury,Manager,Regional,SBWswJtv,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,22,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1062,Mim Mahmud,Staff,Regional,QaIlNPjC,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,22,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1063,Lamia Hasan,Staff,Regional,fcW9ZvXV,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,23,Khalishpur Branch 3,"Khalishpur, Khulna",1064,Sumaiya Alam,Manager,Regional,Jl25QwFS,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,23,Khalishpur Branch 3,"Khalishpur, Khulna",1065,Hasib Alam,Staff,Regional,mKUzQlsm,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,23,Khalishpur Branch 3,"Khalishpur, Khulna",1066,Hasib Alam,Staff,Regional,NO40oDOG,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,24,Narayanganj Sadar Branch 4,"Narayanganj Sadar, Narayanganj",1067,Karim Akter,Manager,Regional,ztkJmT3x,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,24,Narayanganj Sadar Branch 4,"Narayanganj Sadar, Narayanganj",1068,Arnab Mahmud,Staff,Regional,WXxvxbGp,SCZtTZqT
+12,Vertex Electronics Ltd.,Factory,Both,100012,24,Narayanganj Sadar Branch 4,"Narayanganj Sadar, Narayanganj",1069,Mehedi Roy,Staff,Regional,EAfhkYPY,SCZtTZqT
+13,Sundarban Fashion Enterprises,Retail,Receiver,100013,25,Zindabazar Main Branch,"Zindabazar, Sylhet",1070,Tasnim Islam,CEO,Main (CEO),edvZr9Lw,SC3cDqIa
+13,Sundarban Fashion Enterprises,Retail,Receiver,100013,25,Zindabazar Main Branch,"Zindabazar, Sylhet",1071,Ashik Siddiqui,Manager,Regional,EvZoKAMZ,SC3cDqIa
+13,Sundarban Fashion Enterprises,Retail,Receiver,100013,25,Zindabazar Main Branch,"Zindabazar, Sylhet",1072,Ashik Chowdhury,Staff,Regional,GRku644a,SC3cDqIa
+13,Sundarban Fashion Enterprises,Retail,Receiver,100013,25,Zindabazar Main Branch,"Zindabazar, Sylhet",1073,Fahim Chowdhury,Staff,Regional,zncCIyOY,SC3cDqIa
+13,Sundarban Fashion Enterprises,Retail,Receiver,100013,26,Tejgaon Branch 2,"Tejgaon, Dhaka",1074,Nadia Hossain,Manager,Regional,VFvJuIRs,SC3cDqIa
+13,Sundarban Fashion Enterprises,Retail,Receiver,100013,26,Tejgaon Branch 2,"Tejgaon, Dhaka",1075,Rashed Bhuiyan,Staff,Regional,AdNnTEFA,SC3cDqIa
+13,Sundarban Fashion Enterprises,Retail,Receiver,100013,26,Tejgaon Branch 2,"Tejgaon, Dhaka",1076,Mehedi Sarker,Staff,Regional,gsYz9aal,SC3cDqIa
+14,Pacific Agro Enterprises,Hospitality,Supplier,100014,27,Savar Main Branch,"Savar, Dhaka",1077,Tania Mahmud,CEO,Main (CEO),err42pi8,SCipj9Ub
+14,Pacific Agro Enterprises,Hospitality,Supplier,100014,27,Savar Main Branch,"Savar, Dhaka",1078,Mim Ahmed,Manager,Regional,Te1xPngx,SCipj9Ub
+14,Pacific Agro Enterprises,Hospitality,Supplier,100014,27,Savar Main Branch,"Savar, Dhaka",1079,Shakib Jahan,Staff,Regional,itINP49V,SCipj9Ub
+14,Pacific Agro Enterprises,Hospitality,Supplier,100014,27,Savar Main Branch,"Savar, Dhaka",1080,Farhana Roy,Staff,Regional,G4IKMEAu,SCipj9Ub
+15,Delta Retail Holdings,Factory,Both,100015,28,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1081,Mim Haque,CEO,Main (CEO),YaSBhvHG,SCI839GF
+15,Delta Retail Holdings,Factory,Both,100015,28,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1082,Shakib Mahmud,Manager,Regional,5n18qS7D,SCI839GF
+15,Delta Retail Holdings,Factory,Both,100015,28,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1083,Emon Alam,Staff,Regional,L41D5zpp,SCI839GF
+15,Delta Retail Holdings,Factory,Both,100015,28,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1084,Fahim Alam,Staff,Regional,ligasU1U,SCI839GF
+15,Delta Retail Holdings,Factory,Both,100015,29,Khalishpur Branch 2,"Khalishpur, Khulna",1085,Mehedi Chowdhury,Manager,Regional,bLEaXzx1,SCI839GF
+15,Delta Retail Holdings,Factory,Both,100015,29,Khalishpur Branch 2,"Khalishpur, Khulna",1086,Arnab Hossain,Staff,Regional,hGv12ZIi,SCI839GF
+15,Delta Retail Holdings,Factory,Both,100015,29,Khalishpur Branch 2,"Khalishpur, Khulna",1087,Jubayer Rahman,Staff,Regional,w8aW91Wy,SCI839GF
+15,Delta Retail Holdings,Factory,Both,100015,30,Cumilla Sadar Branch 3,"Cumilla Sadar, Cumilla",1088,Mahmud Akter,Manager,Regional,9bAePZMi,SCI839GF
+15,Delta Retail Holdings,Factory,Both,100015,30,Cumilla Sadar Branch 3,"Cumilla Sadar, Cumilla",1089,Sumaiya Jahan,Staff,Regional,wA3A2A29,SCI839GF
+15,Delta Retail Holdings,Factory,Both,100015,30,Cumilla Sadar Branch 3,"Cumilla Sadar, Cumilla",1090,Rahim Bhuiyan,Staff,Regional,ECGA2Dns,SCI839GF
+16,Delta Pharma Co.,Retail,Receiver,100016,31,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1091,Sadia Alam,CEO,Main (CEO),Jk4Zc2TH,SCCbZn9h
+16,Delta Pharma Co.,Retail,Receiver,100016,31,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1092,Tanvir Siddiqui,Manager,Regional,L7Gr3WCx,SCCbZn9h
+16,Delta Pharma Co.,Retail,Receiver,100016,31,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1093,Fatin Ahmed,Staff,Regional,XAAzNAFe,SCCbZn9h
+16,Delta Pharma Co.,Retail,Receiver,100016,31,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1094,Shamin Das,Staff,Regional,kVuWcpbo,SCCbZn9h
+16,Delta Pharma Co.,Retail,Receiver,100016,32,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1095,Arnab Roy,Manager,Regional,bmox15Fg,SCCbZn9h
+16,Delta Pharma Co.,Retail,Receiver,100016,32,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1096,Arman Roy,Staff,Regional,hQ2IGTia,SCCbZn9h
+16,Delta Pharma Co.,Retail,Receiver,100016,32,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1097,Fariha Das,Staff,Regional,rIaLRQ3s,SCCbZn9h
+16,Delta Pharma Co.,Retail,Receiver,100016,33,Khalishpur Branch 3,"Khalishpur, Khulna",1098,Naim Talukder,Manager,Regional,p2fyh79M,SCCbZn9h
+16,Delta Pharma Co.,Retail,Receiver,100016,33,Khalishpur Branch 3,"Khalishpur, Khulna",1099,Rashed Rahman,Staff,Regional,AminE6bS,SCCbZn9h
+16,Delta Pharma Co.,Retail,Receiver,100016,33,Khalishpur Branch 3,"Khalishpur, Khulna",1100,Lamia Mahmud,Staff,Regional,wtpefhsS,SCCbZn9h
+17,Jamuna Agro Enterprises,Hospitality,Supplier,100017,34,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1101,Tanvir Alam,CEO,Main (CEO),j2BA5UuI,SCDLyD6I
+17,Jamuna Agro Enterprises,Hospitality,Supplier,100017,34,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1102,Kamrul Jahan,Manager,Regional,VjvtcDH1,SCDLyD6I
+17,Jamuna Agro Enterprises,Hospitality,Supplier,100017,34,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1103,Sharmin Khan,Staff,Regional,fq6e9pIl,SCDLyD6I
+17,Jamuna Agro Enterprises,Hospitality,Supplier,100017,34,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1104,Zarin Bhuiyan,Staff,Regional,ITDhGPT1,SCDLyD6I
+17,Jamuna Agro Enterprises,Hospitality,Supplier,100017,35,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1105,Tanvir Akter,Manager,Regional,r0K3v6rS,SCDLyD6I
+17,Jamuna Agro Enterprises,Hospitality,Supplier,100017,35,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1106,Rafiq Hasan,Staff,Regional,Wh0JAE3z,SCDLyD6I
+17,Jamuna Agro Enterprises,Hospitality,Supplier,100017,35,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1107,Rashed Karim,Staff,Regional,Jx3hPshx,SCDLyD6I
+18,Global Electronics Enterprises,Factory,Both,100018,36,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1108,Nadia Jahan,CEO,Main (CEO),FoEK9EzK,SCFU0V43
+18,Global Electronics Enterprises,Factory,Both,100018,36,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1109,Emon Jahan,Manager,Regional,8gQY6jbP,SCFU0V43
+18,Global Electronics Enterprises,Factory,Both,100018,36,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1110,Farhana Das,Staff,Regional,QLdbGRjA,SCFU0V43
+18,Global Electronics Enterprises,Factory,Both,100018,36,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1111,Maliha Rahman,Staff,Regional,mCvIItKd,SCFU0V43
+19,Vertex Builders Ltd.,Retail,Receiver,100019,37,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1112,Nabila Khan,CEO,Main (CEO),xdWCyX6F,SCIeHNgP
+19,Vertex Builders Ltd.,Retail,Receiver,100019,37,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1113,Sabina Hasan,Manager,Regional,JMzhghUQ,SCIeHNgP
+19,Vertex Builders Ltd.,Retail,Receiver,100019,37,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1114,Sharmin Rahman,Staff,Regional,1WxOHCCP,SCIeHNgP
+19,Vertex Builders Ltd.,Retail,Receiver,100019,37,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1115,Shakib Jahan,Staff,Regional,6Cl8Hwme,SCIeHNgP
+19,Vertex Builders Ltd.,Retail,Receiver,100019,38,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1116,Tanvir Khan,Manager,Regional,lWrsCo1M,SCIeHNgP
+19,Vertex Builders Ltd.,Retail,Receiver,100019,38,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1117,Mim Roy,Staff,Regional,HBafBa8L,SCIeHNgP
+19,Vertex Builders Ltd.,Retail,Receiver,100019,38,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1118,Naim Hossain,Staff,Regional,17iqRDfD,SCIeHNgP
+19,Vertex Builders Ltd.,Retail,Receiver,100019,39,Tejgaon Branch 3,"Tejgaon, Dhaka",1119,Mahmud Bhuiyan,Manager,Regional,5riEAwhu,SCIeHNgP
+19,Vertex Builders Ltd.,Retail,Receiver,100019,39,Tejgaon Branch 3,"Tejgaon, Dhaka",1120,Fatin Uddin,Staff,Regional,CUd0yHOe,SCIeHNgP
+19,Vertex Builders Ltd.,Retail,Receiver,100019,39,Tejgaon Branch 3,"Tejgaon, Dhaka",1121,Sumaiya Jahan,Staff,Regional,HMfpAqus,SCIeHNgP
+20,Dhaka Foods Enterprises,Hospitality,Supplier,100020,40,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1122,Farhana Akter,CEO,Main (CEO),qWAFdnCO,SCqXfHfz
+20,Dhaka Foods Enterprises,Hospitality,Supplier,100020,40,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1123,Zarin Talukder,Manager,Regional,V4GmV6bp,SCqXfHfz
+20,Dhaka Foods Enterprises,Hospitality,Supplier,100020,40,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1124,Jubayer Islam,Staff,Regional,dB4cPhRt,SCqXfHfz
+20,Dhaka Foods Enterprises,Hospitality,Supplier,100020,40,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1125,Tania Haque,Staff,Regional,bCbPoNEF,SCqXfHfz
+21,Beacon Pharma Ltd.,Factory,Both,100021,41,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1126,Tasnim Mahmud,CEO,Main (CEO),p1po8b3E,SCyPEOHs
+21,Beacon Pharma Ltd.,Factory,Both,100021,41,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1127,Ashik Karim,Manager,Regional,70KUxhHS,SCyPEOHs
+21,Beacon Pharma Ltd.,Factory,Both,100021,41,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1128,Shuvo Alam,Staff,Regional,Yilpylfj,SCyPEOHs
+21,Beacon Pharma Ltd.,Factory,Both,100021,41,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1129,Tasnim Karim,Staff,Regional,IVV6ScHK,SCyPEOHs
+21,Beacon Pharma Ltd.,Factory,Both,100021,42,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1130,Imran Mahmud,Manager,Regional,akuWbwmb,SCyPEOHs
+21,Beacon Pharma Ltd.,Factory,Both,100021,42,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1131,Arnab Das,Staff,Regional,wDW8mASG,SCyPEOHs
+21,Beacon Pharma Ltd.,Factory,Both,100021,42,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1132,Ashik Alam,Staff,Regional,JSfKgl68,SCyPEOHs
+21,Beacon Pharma Ltd.,Factory,Both,100021,43,Khalishpur Branch 3,"Khalishpur, Khulna",1133,Nusrat Hasan,Manager,Regional,063krhhO,SCyPEOHs
+21,Beacon Pharma Ltd.,Factory,Both,100021,43,Khalishpur Branch 3,"Khalishpur, Khulna",1134,Karim Khan,Staff,Regional,Z7kMEvsF,SCyPEOHs
+21,Beacon Pharma Ltd.,Factory,Both,100021,43,Khalishpur Branch 3,"Khalishpur, Khulna",1135,Farhana Islam,Staff,Regional,MhbMrICd,SCyPEOHs
+22,Sterling Hardware Ltd.,Retail,Receiver,100022,44,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1136,Tanvir Mahmud,CEO,Main (CEO),yOIjJzuQ,SCGF1uOe
+22,Sterling Hardware Ltd.,Retail,Receiver,100022,44,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1137,Arman Mahmud,Manager,Regional,3VW8qslN,SCGF1uOe
+22,Sterling Hardware Ltd.,Retail,Receiver,100022,44,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1138,Mahmud Islam,Staff,Regional,ZitYsfZK,SCGF1uOe
+22,Sterling Hardware Ltd.,Retail,Receiver,100022,44,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1139,Rifat Akter,Staff,Regional,nTvodIBT,SCGF1uOe
+23,Beacon Agro Group,Hospitality,Supplier,100023,45,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1140,Rashed Uddin,CEO,Main (CEO),4B6gactU,SC5KYSSP
+23,Beacon Agro Group,Hospitality,Supplier,100023,45,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1141,Sabina Talukder,Manager,Regional,1O2rLW1y,SC5KYSSP
+23,Beacon Agro Group,Hospitality,Supplier,100023,45,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1142,Sajid Das,Staff,Regional,FP8gLt8p,SC5KYSSP
+23,Beacon Agro Group,Hospitality,Supplier,100023,45,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1143,Nabila Uddin,Staff,Regional,mUfKxhWq,SC5KYSSP
+24,Vertex Mart Group,Factory,Both,100024,46,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1144,Sharmin Alam,CEO,Main (CEO),gy3v166l,SCoGXI29
+24,Vertex Mart Group,Factory,Both,100024,46,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1145,Nusrat Alam,Manager,Regional,dlABeULw,SCoGXI29
+24,Vertex Mart Group,Factory,Both,100024,46,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1146,Hasib Bhuiyan,Staff,Regional,gr5x0qEd,SCoGXI29
+24,Vertex Mart Group,Factory,Both,100024,46,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1147,Farhana Chowdhury,Staff,Regional,raRN8Y6H,SCoGXI29
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,47,Mymensingh Sadar Main Branch,"Mymensingh Sadar, Mymensingh",1148,Zarin Haque,CEO,Main (CEO),6muYWXiU,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,47,Mymensingh Sadar Main Branch,"Mymensingh Sadar, Mymensingh",1149,Hasib Alam,Manager,Regional,UqKjTZbW,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,47,Mymensingh Sadar Main Branch,"Mymensingh Sadar, Mymensingh",1150,Sabina Karim,Staff,Regional,dSdzQGlE,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,47,Mymensingh Sadar Main Branch,"Mymensingh Sadar, Mymensingh",1151,Rahim Islam,Staff,Regional,SUrN9oGv,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,48,Motijheel Branch 2,"Motijheel, Dhaka",1152,Imran Das,Manager,Regional,Njgg6bhl,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,48,Motijheel Branch 2,"Motijheel, Dhaka",1153,Karim Mahmud,Staff,Regional,4w8Y5YWk,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,48,Motijheel Branch 2,"Motijheel, Dhaka",1154,Sabina Uddin,Staff,Regional,iSLfIpdu,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,49,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1155,Imran Das,Manager,Regional,9F267bKX,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,49,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1156,Kamrul Khan,Staff,Regional,puaqNiGf,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,49,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1157,Jubayer Roy,Staff,Regional,PIcHn8Lz,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,50,Banani Branch 4,"Banani, Dhaka",1158,Naim Mahmud,Manager,Regional,DRFSmmba,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,50,Banani Branch 4,"Banani, Dhaka",1159,Lamia Karim,Staff,Regional,H84vZBvd,SCBPAmGx
+25,Sundarban Fashion Holdings,Retail,Receiver,100025,50,Banani Branch 4,"Banani, Dhaka",1160,Anika Chowdhury,Staff,Regional,7B7peC78,SCBPAmGx
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,51,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1161,Rafiq Bhuiyan,CEO,Main (CEO),PN68fH40,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,51,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1162,Tasnim Khan,Manager,Regional,omkls7Se,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,51,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1163,Nusrat Alam,Staff,Regional,dubeiKMR,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,51,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1164,Arnab Rahman,Staff,Regional,CuJKAz42,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,52,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1165,Zarin Jahan,Manager,Regional,6VNg6C4k,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,52,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1166,Rafiq Das,Staff,Regional,nLJVA1TL,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,52,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1167,Rafiq Ahmed,Staff,Regional,lVUziuTs,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,53,Khalishpur Branch 3,"Khalishpur, Khulna",1168,Nusrat Siddiqui,Manager,Regional,EdRwyxWN,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,53,Khalishpur Branch 3,"Khalishpur, Khulna",1169,Rafiq Hasan,Staff,Regional,DRdoLwxm,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,53,Khalishpur Branch 3,"Khalishpur, Khulna",1170,Rafiq Mahmud,Staff,Regional,A9HNPpDT,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,54,Tejgaon Branch 4,"Tejgaon, Dhaka",1171,Maliha Mahmud,Manager,Regional,QtkjzGZf,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,54,Tejgaon Branch 4,"Tejgaon, Dhaka",1172,Tarek Siddiqui,Staff,Regional,AnPu1hFP,SCqEnZRL
+26,Prime Hospitality Co.,Hospitality,Supplier,100026,54,Tejgaon Branch 4,"Tejgaon, Dhaka",1173,Sumaiya Sarker,Staff,Regional,Fxrm9DTf,SCqEnZRL
+27,Delta Supply Enterprises,Factory,Both,100027,55,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1174,Zarin Karim,CEO,Main (CEO),LIICML0u,SCdbWNuD
+27,Delta Supply Enterprises,Factory,Both,100027,55,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1175,Karim Akter,Manager,Regional,A5kI22Yx,SCdbWNuD
+27,Delta Supply Enterprises,Factory,Both,100027,55,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1176,Zarin Siddiqui,Staff,Regional,YzmmHBqq,SCdbWNuD
+27,Delta Supply Enterprises,Factory,Both,100027,55,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1177,Nadia Ahmed,Staff,Regional,6kwXajXB,SCdbWNuD
+27,Delta Supply Enterprises,Factory,Both,100027,56,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1178,Farhana Ahmed,Manager,Regional,4T6plXpH,SCdbWNuD
+27,Delta Supply Enterprises,Factory,Both,100027,56,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1179,Mehedi Ahmed,Staff,Regional,eDLTGdD1,SCdbWNuD
+27,Delta Supply Enterprises,Factory,Both,100027,56,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1180,Lamia Rahman,Staff,Regional,Ej7J6MBD,SCdbWNuD
+27,Delta Supply Enterprises,Factory,Both,100027,57,Shaheb Bazar Branch 3,"Shaheb Bazar, Rajshahi",1181,Tarek Siddiqui,Manager,Regional,PnVuVjhv,SCdbWNuD
+27,Delta Supply Enterprises,Factory,Both,100027,57,Shaheb Bazar Branch 3,"Shaheb Bazar, Rajshahi",1182,Arnab Ahmed,Staff,Regional,qKE5da1T,SCdbWNuD
+27,Delta Supply Enterprises,Factory,Both,100027,57,Shaheb Bazar Branch 3,"Shaheb Bazar, Rajshahi",1183,Shakib Jahan,Staff,Regional,lT4LGhC9,SCdbWNuD
+28,Padma Fashion Ltd.,Retail,Receiver,100028,58,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1184,Nadia Chowdhury,CEO,Main (CEO),3JuXO0Oh,SCD7FGHS
+28,Padma Fashion Ltd.,Retail,Receiver,100028,58,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1185,Sabina Sarker,Manager,Regional,vYUiaRd8,SCD7FGHS
+28,Padma Fashion Ltd.,Retail,Receiver,100028,58,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1186,Shuvo Rahman,Staff,Regional,BShPb9oQ,SCD7FGHS
+28,Padma Fashion Ltd.,Retail,Receiver,100028,58,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1187,Jubayer Uddin,Staff,Regional,GnTd5Rmz,SCD7FGHS
+28,Padma Fashion Ltd.,Retail,Receiver,100028,59,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1188,Rahim Hasan,Manager,Regional,hVjestxi,SCD7FGHS
+28,Padma Fashion Ltd.,Retail,Receiver,100028,59,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1189,Maliha Islam,Staff,Regional,dsFrnm3b,SCD7FGHS
+28,Padma Fashion Ltd.,Retail,Receiver,100028,59,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1190,Fatin Siddiqui,Staff,Regional,fUkKeA0R,SCD7FGHS
+29,Silver Ceramics International,Hospitality,Supplier,100029,60,Savar Main Branch,"Savar, Dhaka",1191,Jubayer Haque,CEO,Main (CEO),PB0Euht8,SCDcwjrH
+29,Silver Ceramics International,Hospitality,Supplier,100029,60,Savar Main Branch,"Savar, Dhaka",1192,Nadia Uddin,Manager,Regional,hLasuq7G,SCDcwjrH
+29,Silver Ceramics International,Hospitality,Supplier,100029,60,Savar Main Branch,"Savar, Dhaka",1193,Kamrul Uddin,Staff,Regional,EuR0yzjB,SCDcwjrH
+29,Silver Ceramics International,Hospitality,Supplier,100029,60,Savar Main Branch,"Savar, Dhaka",1194,Rafiq Karim,Staff,Regional,0EHRAe71,SCDcwjrH
+30,Summit Pharma Group,Factory,Both,100030,61,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1195,Shamin Alam,CEO,Main (CEO),pQf8riSF,SCmbnE7H
+30,Summit Pharma Group,Factory,Both,100030,61,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1196,Karim Hossain,Manager,Regional,vOJzH29e,SCmbnE7H
+30,Summit Pharma Group,Factory,Both,100030,61,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1197,Nadia Talukder,Staff,Regional,AQZxomXr,SCmbnE7H
+30,Summit Pharma Group,Factory,Both,100030,61,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1198,Tasnim Uddin,Staff,Regional,qovHAfOo,SCmbnE7H
+30,Summit Pharma Group,Factory,Both,100030,62,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1199,Rafiq Sarker,Manager,Regional,bWwzRyWN,SCmbnE7H
+30,Summit Pharma Group,Factory,Both,100030,62,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1200,Arnab Ahmed,Staff,Regional,b9siZZ3L,SCmbnE7H
+30,Summit Pharma Group,Factory,Both,100030,62,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1201,Tarek Uddin,Staff,Regional,PgXuylA1,SCmbnE7H
+30,Summit Pharma Group,Factory,Both,100030,63,Uttara Sector-7 Branch 3,"Uttara Sector-7, Dhaka",1202,Emon Mahmud,Manager,Regional,aGM4WmoN,SCmbnE7H
+30,Summit Pharma Group,Factory,Both,100030,63,Uttara Sector-7 Branch 3,"Uttara Sector-7, Dhaka",1203,Hasib Ahmed,Staff,Regional,sBB5bodX,SCmbnE7H
+30,Summit Pharma Group,Factory,Both,100030,63,Uttara Sector-7 Branch 3,"Uttara Sector-7, Dhaka",1204,Fariha Ahmed,Staff,Regional,KMYSqrye,SCmbnE7H
+31,Summit Textiles Solutions,Retail,Receiver,100031,64,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1205,Sharmin Das,CEO,Main (CEO),ZHOHyVl5,SCsilaJa
+31,Summit Textiles Solutions,Retail,Receiver,100031,64,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1206,Tasnim Mahmud,Manager,Regional,0bpepF8s,SCsilaJa
+31,Summit Textiles Solutions,Retail,Receiver,100031,64,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1207,Emon Ahmed,Staff,Regional,tJicRgXH,SCsilaJa
+31,Summit Textiles Solutions,Retail,Receiver,100031,64,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1208,Tasnim Roy,Staff,Regional,D3D6KHHj,SCsilaJa
+32,Beacon Fashion Ltd.,Hospitality,Supplier,100032,65,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1209,Farhana Akter,CEO,Main (CEO),XQ9OCTQG,SCO9WpLi
+32,Beacon Fashion Ltd.,Hospitality,Supplier,100032,65,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1210,Emon Bhuiyan,Manager,Regional,R9LlaPws,SCO9WpLi
+32,Beacon Fashion Ltd.,Hospitality,Supplier,100032,65,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1211,Mehedi Karim,Staff,Regional,sn8dGn7N,SCO9WpLi
+32,Beacon Fashion Ltd.,Hospitality,Supplier,100032,65,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1212,Naim Uddin,Staff,Regional,ozJtKc2c,SCO9WpLi
+32,Beacon Fashion Ltd.,Hospitality,Supplier,100032,66,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1213,Maliha Islam,Manager,Regional,XC6LveTo,SCO9WpLi
+32,Beacon Fashion Ltd.,Hospitality,Supplier,100032,66,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1214,Mahmud Hossain,Staff,Regional,U47djeJt,SCO9WpLi
+32,Beacon Fashion Ltd.,Hospitality,Supplier,100032,66,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1215,Mehedi Hossain,Staff,Regional,jcuvFSZh,SCO9WpLi
+32,Beacon Fashion Ltd.,Hospitality,Supplier,100032,67,Nasirabad Branch 3,"Nasirabad, Chattogram",1216,Sharmin Rahman,Manager,Regional,bjpbblMV,SCO9WpLi
+32,Beacon Fashion Ltd.,Hospitality,Supplier,100032,67,Nasirabad Branch 3,"Nasirabad, Chattogram",1217,Arman Talukder,Staff,Regional,FfBV9dAg,SCO9WpLi
+32,Beacon Fashion Ltd.,Hospitality,Supplier,100032,67,Nasirabad Branch 3,"Nasirabad, Chattogram",1218,Nabila Akter,Staff,Regional,VSGiWhIO,SCO9WpLi
+33,Pacific Hardware Holdings,Factory,Both,100033,68,Khalishpur Main Branch,"Khalishpur, Khulna",1219,Mahmud Chowdhury,CEO,Main (CEO),InEXrZDG,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,68,Khalishpur Main Branch,"Khalishpur, Khulna",1220,Fatin Ahmed,Manager,Regional,PqPpssWZ,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,68,Khalishpur Main Branch,"Khalishpur, Khulna",1221,Mehedi Karim,Staff,Regional,s6rZbF6j,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,68,Khalishpur Main Branch,"Khalishpur, Khulna",1222,Fahim Talukder,Staff,Regional,Fi4VwWEE,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,69,Motijheel Branch 2,"Motijheel, Dhaka",1223,Fatin Karim,Manager,Regional,vQqMnfSY,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,69,Motijheel Branch 2,"Motijheel, Dhaka",1224,Rafiq Mahmud,Staff,Regional,ISC51d3x,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,69,Motijheel Branch 2,"Motijheel, Dhaka",1225,Anika Akter,Staff,Regional,eUM5VqOH,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,70,Mymensingh Sadar Branch 3,"Mymensingh Sadar, Mymensingh",1226,Ashik Karim,Manager,Regional,U5OJlizC,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,70,Mymensingh Sadar Branch 3,"Mymensingh Sadar, Mymensingh",1227,Tania Rahman,Staff,Regional,mC6rJJBE,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,70,Mymensingh Sadar Branch 3,"Mymensingh Sadar, Mymensingh",1228,Imran Alam,Staff,Regional,h521er3h,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,71,Dhanmondi Branch 4,"Dhanmondi, Dhaka",1229,Anika Sarker,Manager,Regional,ow0y1DHn,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,71,Dhanmondi Branch 4,"Dhanmondi, Dhaka",1230,Rifat Ahmed,Staff,Regional,L4qGfD6g,SC99TYjW
+33,Pacific Hardware Holdings,Factory,Both,100033,71,Dhanmondi Branch 4,"Dhanmondi, Dhaka",1231,Rashed Akter,Staff,Regional,u87iZszu,SC99TYjW
+34,Global Apparel Group,Retail,Receiver,100034,72,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1232,Mim Siddiqui,CEO,Main (CEO),cxlklK29,SCPqsK3n
+34,Global Apparel Group,Retail,Receiver,100034,72,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1233,Zarin Uddin,Manager,Regional,ySr5SVOG,SCPqsK3n
+34,Global Apparel Group,Retail,Receiver,100034,72,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1234,Jubayer Siddiqui,Staff,Regional,BASaAVkh,SCPqsK3n
+34,Global Apparel Group,Retail,Receiver,100034,72,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1235,Nabila Hossain,Staff,Regional,L4LYQXjQ,SCPqsK3n
+34,Global Apparel Group,Retail,Receiver,100034,73,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1236,Sabina Khan,Manager,Regional,ea1ieth2,SCPqsK3n
+34,Global Apparel Group,Retail,Receiver,100034,73,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1237,Sadia Sarker,Staff,Regional,dlbNrO95,SCPqsK3n
+34,Global Apparel Group,Retail,Receiver,100034,73,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1238,Arnab Hasan,Staff,Regional,kQ1yNfiA,SCPqsK3n
+35,Jamuna Retail Holdings,Hospitality,Supplier,100035,74,Agrabad Main Branch,"Agrabad, Chattogram",1239,Nusrat Rahman,CEO,Main (CEO),5ah1VRRm,SCN86oDn
+35,Jamuna Retail Holdings,Hospitality,Supplier,100035,74,Agrabad Main Branch,"Agrabad, Chattogram",1240,Sabina Das,Manager,Regional,9v3KIMvA,SCN86oDn
+35,Jamuna Retail Holdings,Hospitality,Supplier,100035,74,Agrabad Main Branch,"Agrabad, Chattogram",1241,Zarin Roy,Staff,Regional,KzaZvuXN,SCN86oDn
+35,Jamuna Retail Holdings,Hospitality,Supplier,100035,74,Agrabad Main Branch,"Agrabad, Chattogram",1242,Fahim Ahmed,Staff,Regional,kVKwbK78,SCN86oDn
+35,Jamuna Retail Holdings,Hospitality,Supplier,100035,75,Cumilla Sadar Branch 2,"Cumilla Sadar, Cumilla",1243,Shuvo Khan,Manager,Regional,fsvRIrfV,SCN86oDn
+35,Jamuna Retail Holdings,Hospitality,Supplier,100035,75,Cumilla Sadar Branch 2,"Cumilla Sadar, Cumilla",1244,Rashed Hasan,Staff,Regional,BHpBXRZB,SCN86oDn
+35,Jamuna Retail Holdings,Hospitality,Supplier,100035,75,Cumilla Sadar Branch 2,"Cumilla Sadar, Cumilla",1245,Naim Uddin,Staff,Regional,7DcUViCW,SCN86oDn
+35,Jamuna Retail Holdings,Hospitality,Supplier,100035,76,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1246,Nabila Khan,Manager,Regional,P1vujQ31,SCN86oDn
+35,Jamuna Retail Holdings,Hospitality,Supplier,100035,76,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1247,Fahim Roy,Staff,Regional,ocmv2Unr,SCN86oDn
+35,Jamuna Retail Holdings,Hospitality,Supplier,100035,76,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1248,Fatin Roy,Staff,Regional,KXrQwDIy,SCN86oDn
+36,Beacon Fashion Holdings,Factory,Both,100036,77,Khalishpur Main Branch,"Khalishpur, Khulna",1249,Fatin Uddin,CEO,Main (CEO),yC1HRSxU,SC8ZJjov
+36,Beacon Fashion Holdings,Factory,Both,100036,77,Khalishpur Main Branch,"Khalishpur, Khulna",1250,Shakib Roy,Manager,Regional,w1Rx8ru3,SC8ZJjov
+36,Beacon Fashion Holdings,Factory,Both,100036,77,Khalishpur Main Branch,"Khalishpur, Khulna",1251,Rashed Siddiqui,Staff,Regional,zrICGLrE,SC8ZJjov
+36,Beacon Fashion Holdings,Factory,Both,100036,77,Khalishpur Main Branch,"Khalishpur, Khulna",1252,Imran Uddin,Staff,Regional,lMuOIp2k,SC8ZJjov
+36,Beacon Fashion Holdings,Factory,Both,100036,78,Gazipur Sadar Branch 2,"Gazipur Sadar, Gazipur",1253,Rafiq Karim,Manager,Regional,M9iDRQO0,SC8ZJjov
+36,Beacon Fashion Holdings,Factory,Both,100036,78,Gazipur Sadar Branch 2,"Gazipur Sadar, Gazipur",1254,Nusrat Das,Staff,Regional,W3oGGRNQ,SC8ZJjov
+36,Beacon Fashion Holdings,Factory,Both,100036,78,Gazipur Sadar Branch 2,"Gazipur Sadar, Gazipur",1255,Rafiq Khan,Staff,Regional,FNNTQJJv,SC8ZJjov
+36,Beacon Fashion Holdings,Factory,Both,100036,79,Narayanganj Sadar Branch 3,"Narayanganj Sadar, Narayanganj",1256,Shakib Khan,Manager,Regional,41UF5qDm,SC8ZJjov
+36,Beacon Fashion Holdings,Factory,Both,100036,79,Narayanganj Sadar Branch 3,"Narayanganj Sadar, Narayanganj",1257,Rifat Bhuiyan,Staff,Regional,XWCWJJwC,SC8ZJjov
+36,Beacon Fashion Holdings,Factory,Both,100036,79,Narayanganj Sadar Branch 3,"Narayanganj Sadar, Narayanganj",1258,Rafiq Jahan,Staff,Regional,JjobeuVk,SC8ZJjov
+37,Padma Ceramics Solutions,Retail,Receiver,100037,80,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1259,Sabina Das,CEO,Main (CEO),0aJpz6k9,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,80,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1260,Farhana Ahmed,Manager,Regional,4ZOll6Yy,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,80,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1261,Tarek Das,Staff,Regional,mqUYDfIP,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,80,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1262,Fariha Akter,Staff,Regional,eHCv8PUJ,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,81,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1263,Kamrul Siddiqui,Manager,Regional,oW7NNnc3,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,81,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1264,Tasnim Ahmed,Staff,Regional,j67AtNyQ,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,81,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1265,Kamrul Akter,Staff,Regional,6kJSQaI1,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,82,Gulshan-2 Branch 3,"Gulshan-2, Dhaka",1266,Hasib Rahman,Manager,Regional,sUlvnNBX,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,82,Gulshan-2 Branch 3,"Gulshan-2, Dhaka",1267,Sumaiya Haque,Staff,Regional,VWPinzpj,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,82,Gulshan-2 Branch 3,"Gulshan-2, Dhaka",1268,Kamrul Islam,Staff,Regional,d8w4IAv5,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,83,Marine Drive Branch 4,"Marine Drive, Coxs Bazar",1269,Ashik Siddiqui,Manager,Regional,0f4heIao,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,83,Marine Drive Branch 4,"Marine Drive, Coxs Bazar",1270,Nabila Akter,Staff,Regional,zDDaBCfq,SC135J8H
+37,Padma Ceramics Solutions,Retail,Receiver,100037,83,Marine Drive Branch 4,"Marine Drive, Coxs Bazar",1271,Sabina Khan,Staff,Regional,XwHzWWBq,SC135J8H
+38,Jamuna Industries Solutions,Hospitality,Supplier,100038,84,Khalishpur Main Branch,"Khalishpur, Khulna",1272,Fahim Mahmud,CEO,Main (CEO),82oOw2Ik,SCSiYff5
+38,Jamuna Industries Solutions,Hospitality,Supplier,100038,84,Khalishpur Main Branch,"Khalishpur, Khulna",1273,Shakib Ahmed,Manager,Regional,YXhenXjB,SCSiYff5
+38,Jamuna Industries Solutions,Hospitality,Supplier,100038,84,Khalishpur Main Branch,"Khalishpur, Khulna",1274,Arnab Haque,Staff,Regional,imlYbjH5,SCSiYff5
+38,Jamuna Industries Solutions,Hospitality,Supplier,100038,84,Khalishpur Main Branch,"Khalishpur, Khulna",1275,Anika Karim,Staff,Regional,C0VcPeyK,SCSiYff5
+39,Southern Resorts Co.,Factory,Both,100039,85,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1276,Shakib Uddin,CEO,Main (CEO),1bHuuV0l,SCJaLdfC
+39,Southern Resorts Co.,Factory,Both,100039,85,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1277,Sumaiya Uddin,Manager,Regional,2IixLek4,SCJaLdfC
+39,Southern Resorts Co.,Factory,Both,100039,85,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1278,Sabina Das,Staff,Regional,a3UdsmbU,SCJaLdfC
+39,Southern Resorts Co.,Factory,Both,100039,85,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1279,Shamin Hossain,Staff,Regional,i7IdGeKE,SCJaLdfC
+39,Southern Resorts Co.,Factory,Both,100039,86,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1280,Farhana Roy,Manager,Regional,On1ihzCH,SCJaLdfC
+39,Southern Resorts Co.,Factory,Both,100039,86,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1281,Nadia Jahan,Staff,Regional,kMsnujSW,SCJaLdfC
+39,Southern Resorts Co.,Factory,Both,100039,86,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1282,Arman Mahmud,Staff,Regional,KRUp740U,SCJaLdfC
+39,Southern Resorts Co.,Factory,Both,100039,87,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1283,Tania Siddiqui,Manager,Regional,Z655YOTj,SCJaLdfC
+39,Southern Resorts Co.,Factory,Both,100039,87,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1284,Shakib Roy,Staff,Regional,JomX5Xok,SCJaLdfC
+39,Southern Resorts Co.,Factory,Both,100039,87,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1285,Sabina Khan,Staff,Regional,HxGcM8Hi,SCJaLdfC
+40,Horizon Builders International,Retail,Receiver,100040,88,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1286,Anika Hasan,CEO,Main (CEO),PQ8dJc3v,SCHmW9MR
+40,Horizon Builders International,Retail,Receiver,100040,88,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1287,Rifat Akter,Manager,Regional,fDok6pAD,SCHmW9MR
+40,Horizon Builders International,Retail,Receiver,100040,88,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1288,Anika Rahman,Staff,Regional,l8ISCwqr,SCHmW9MR
+40,Horizon Builders International,Retail,Receiver,100040,88,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1289,Nusrat Das,Staff,Regional,UDGuBr2G,SCHmW9MR
+40,Horizon Builders International,Retail,Receiver,100040,89,Zindabazar Branch 2,"Zindabazar, Sylhet",1290,Fariha Ahmed,Manager,Regional,A4MJJ1sz,SCHmW9MR
+40,Horizon Builders International,Retail,Receiver,100040,89,Zindabazar Branch 2,"Zindabazar, Sylhet",1291,Karim Mahmud,Staff,Regional,bAtJ4vhr,SCHmW9MR
+40,Horizon Builders International,Retail,Receiver,100040,89,Zindabazar Branch 2,"Zindabazar, Sylhet",1292,Sajid Siddiqui,Staff,Regional,zUMjQJyq,SCHmW9MR
+41,Royal Logistics Group,Hospitality,Supplier,100041,90,Tejgaon Main Branch,"Tejgaon, Dhaka",1293,Anika Siddiqui,CEO,Main (CEO),jHk8zOJY,SCOU9acN
+41,Royal Logistics Group,Hospitality,Supplier,100041,90,Tejgaon Main Branch,"Tejgaon, Dhaka",1294,Zarin Bhuiyan,Manager,Regional,hfnMHynx,SCOU9acN
+41,Royal Logistics Group,Hospitality,Supplier,100041,90,Tejgaon Main Branch,"Tejgaon, Dhaka",1295,Ashik Rahman,Staff,Regional,GzkjgYNt,SCOU9acN
+41,Royal Logistics Group,Hospitality,Supplier,100041,90,Tejgaon Main Branch,"Tejgaon, Dhaka",1296,Rashed Rahman,Staff,Regional,xQ3MxhIP,SCOU9acN
+41,Royal Logistics Group,Hospitality,Supplier,100041,91,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1297,Sajid Jahan,Manager,Regional,p3D25C8F,SCOU9acN
+41,Royal Logistics Group,Hospitality,Supplier,100041,91,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1298,Fahim Haque,Staff,Regional,RNDLXkLh,SCOU9acN
+41,Royal Logistics Group,Hospitality,Supplier,100041,91,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1299,Arnab Akter,Staff,Regional,UNCjydu9,SCOU9acN
+42,Prime Pharma Holdings,Factory,Both,100042,92,Khalishpur Main Branch,"Khalishpur, Khulna",1300,Arman Chowdhury,CEO,Main (CEO),5cUeiGgP,SC96XCFZ
+42,Prime Pharma Holdings,Factory,Both,100042,92,Khalishpur Main Branch,"Khalishpur, Khulna",1301,Sabina Roy,Manager,Regional,TZ9dyMGN,SC96XCFZ
+42,Prime Pharma Holdings,Factory,Both,100042,92,Khalishpur Main Branch,"Khalishpur, Khulna",1302,Kamrul Roy,Staff,Regional,BhGVb1gS,SC96XCFZ
+42,Prime Pharma Holdings,Factory,Both,100042,92,Khalishpur Main Branch,"Khalishpur, Khulna",1303,Kamrul Alam,Staff,Regional,AFSxwV6E,SC96XCFZ
+42,Prime Pharma Holdings,Factory,Both,100042,93,Motijheel Branch 2,"Motijheel, Dhaka",1304,Hasib Sarker,Manager,Regional,DoWuFcYQ,SC96XCFZ
+42,Prime Pharma Holdings,Factory,Both,100042,93,Motijheel Branch 2,"Motijheel, Dhaka",1305,Maliha Das,Staff,Regional,JyVZwkk6,SC96XCFZ
+42,Prime Pharma Holdings,Factory,Both,100042,93,Motijheel Branch 2,"Motijheel, Dhaka",1306,Farhana Mahmud,Staff,Regional,K8DAJi95,SC96XCFZ
+42,Prime Pharma Holdings,Factory,Both,100042,94,Mirpur-10 Branch 3,"Mirpur-10, Dhaka",1307,Nabila Talukder,Manager,Regional,PK6gXxJ6,SC96XCFZ
+42,Prime Pharma Holdings,Factory,Both,100042,94,Mirpur-10 Branch 3,"Mirpur-10, Dhaka",1308,Anika Islam,Staff,Regional,AxvQLVbp,SC96XCFZ
+42,Prime Pharma Holdings,Factory,Both,100042,94,Mirpur-10 Branch 3,"Mirpur-10, Dhaka",1309,Rafiq Ahmed,Staff,Regional,3k4deyxz,SC96XCFZ
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,95,Nasirabad Main Branch,"Nasirabad, Chattogram",1310,Arnab Karim,CEO,Main (CEO),IPybCC4z,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,95,Nasirabad Main Branch,"Nasirabad, Chattogram",1311,Mim Sarker,Manager,Regional,doXQlXZ6,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,95,Nasirabad Main Branch,"Nasirabad, Chattogram",1312,Maliha Khan,Staff,Regional,WZNdUnzp,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,95,Nasirabad Main Branch,"Nasirabad, Chattogram",1313,Mehedi Bhuiyan,Staff,Regional,s0QMRfgF,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,96,Agrabad Branch 2,"Agrabad, Chattogram",1314,Nabila Chowdhury,Manager,Regional,G08OhJ8m,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,96,Agrabad Branch 2,"Agrabad, Chattogram",1315,Tania Bhuiyan,Staff,Regional,3an20fp2,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,96,Agrabad Branch 2,"Agrabad, Chattogram",1316,Fariha Siddiqui,Staff,Regional,x7exlXCC,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,97,Bogura Sadar Branch 3,"Bogura Sadar, Bogura",1317,Jubayer Jahan,Manager,Regional,kMplGCdA,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,97,Bogura Sadar Branch 3,"Bogura Sadar, Bogura",1318,Nadia Chowdhury,Staff,Regional,ChS3fcqJ,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,97,Bogura Sadar Branch 3,"Bogura Sadar, Bogura",1319,Sadia Roy,Staff,Regional,3KKm6Khh,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,98,Banani Branch 4,"Banani, Dhaka",1320,Ashik Hasan,Manager,Regional,2jnkXI4e,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,98,Banani Branch 4,"Banani, Dhaka",1321,Tania Sarker,Staff,Regional,yGgtNUfR,SCn4wNyS
+43,Horizon Fashion Ltd.,Retail,Receiver,100043,98,Banani Branch 4,"Banani, Dhaka",1322,Maliha Akter,Staff,Regional,zC09z4O4,SCn4wNyS
+44,Prime Resorts Group,Hospitality,Supplier,100044,99,Agrabad Main Branch,"Agrabad, Chattogram",1323,Kamrul Akter,CEO,Main (CEO),OF5w9KIo,SCWxm0dS
+44,Prime Resorts Group,Hospitality,Supplier,100044,99,Agrabad Main Branch,"Agrabad, Chattogram",1324,Tarek Alam,Manager,Regional,pKrccVvH,SCWxm0dS
+44,Prime Resorts Group,Hospitality,Supplier,100044,99,Agrabad Main Branch,"Agrabad, Chattogram",1325,Rahim Khan,Staff,Regional,4idiBdIJ,SCWxm0dS
+44,Prime Resorts Group,Hospitality,Supplier,100044,99,Agrabad Main Branch,"Agrabad, Chattogram",1326,Ashik Rahman,Staff,Regional,xaadW2nq,SCWxm0dS
+44,Prime Resorts Group,Hospitality,Supplier,100044,100,Khalishpur Branch 2,"Khalishpur, Khulna",1327,Sumaiya Haque,Manager,Regional,m9JUVqiK,SCWxm0dS
+44,Prime Resorts Group,Hospitality,Supplier,100044,100,Khalishpur Branch 2,"Khalishpur, Khulna",1328,Karim Alam,Staff,Regional,h94mNtS0,SCWxm0dS
+44,Prime Resorts Group,Hospitality,Supplier,100044,100,Khalishpur Branch 2,"Khalishpur, Khulna",1329,Mahmud Haque,Staff,Regional,Zt9xxt5m,SCWxm0dS
+45,Global Hardware Ltd.,Factory,Both,100045,101,Khalishpur Main Branch,"Khalishpur, Khulna",1330,Mim Haque,CEO,Main (CEO),QeggU3tH,SCeVfknl
+45,Global Hardware Ltd.,Factory,Both,100045,101,Khalishpur Main Branch,"Khalishpur, Khulna",1331,Rafiq Das,Manager,Regional,0wpnyLnk,SCeVfknl
+45,Global Hardware Ltd.,Factory,Both,100045,101,Khalishpur Main Branch,"Khalishpur, Khulna",1332,Maliha Khan,Staff,Regional,yvznMZ4I,SCeVfknl
+45,Global Hardware Ltd.,Factory,Both,100045,101,Khalishpur Main Branch,"Khalishpur, Khulna",1333,Rahim Sarker,Staff,Regional,0uyOXjX5,SCeVfknl
+45,Global Hardware Ltd.,Factory,Both,100045,102,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1334,Imran Haque,Manager,Regional,g4DUGTHU,SCeVfknl
+45,Global Hardware Ltd.,Factory,Both,100045,102,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1335,Farhana Hossain,Staff,Regional,fx3AAlo9,SCeVfknl
+45,Global Hardware Ltd.,Factory,Both,100045,102,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1336,Shamin Ahmed,Staff,Regional,lMayx9tW,SCeVfknl
+45,Global Hardware Ltd.,Factory,Both,100045,103,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1337,Emon Hasan,Manager,Regional,aAZvweM1,SCeVfknl
+45,Global Hardware Ltd.,Factory,Both,100045,103,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1338,Farhana Sarker,Staff,Regional,f5aE8dV8,SCeVfknl
+45,Global Hardware Ltd.,Factory,Both,100045,103,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1339,Mehedi Sarker,Staff,Regional,S22wI7Sw,SCeVfknl
+46,Beacon Ceramics Enterprises,Retail,Receiver,100046,104,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1340,Sabina Das,CEO,Main (CEO),oW7mT3OF,SCajg1y9
+46,Beacon Ceramics Enterprises,Retail,Receiver,100046,104,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1341,Mahmud Sarker,Manager,Regional,LFZToIf6,SCajg1y9
+46,Beacon Ceramics Enterprises,Retail,Receiver,100046,104,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1342,Kamrul Jahan,Staff,Regional,e6twbeRR,SCajg1y9
+46,Beacon Ceramics Enterprises,Retail,Receiver,100046,104,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1343,Karim Alam,Staff,Regional,RPfDFe0c,SCajg1y9
+46,Beacon Ceramics Enterprises,Retail,Receiver,100046,105,Shaheb Bazar Branch 2,"Shaheb Bazar, Rajshahi",1344,Rahim Sarker,Manager,Regional,3Sk7Mqrt,SCajg1y9
+46,Beacon Ceramics Enterprises,Retail,Receiver,100046,105,Shaheb Bazar Branch 2,"Shaheb Bazar, Rajshahi",1345,Sabina Hossain,Staff,Regional,mVU61GMw,SCajg1y9
+46,Beacon Ceramics Enterprises,Retail,Receiver,100046,105,Shaheb Bazar Branch 2,"Shaheb Bazar, Rajshahi",1346,Fariha Chowdhury,Staff,Regional,5sWb5twf,SCajg1y9
+46,Beacon Ceramics Enterprises,Retail,Receiver,100046,106,Savar Branch 3,"Savar, Dhaka",1347,Mim Bhuiyan,Manager,Regional,12qAL2VR,SCajg1y9
+46,Beacon Ceramics Enterprises,Retail,Receiver,100046,106,Savar Branch 3,"Savar, Dhaka",1348,Nusrat Karim,Staff,Regional,u0EMhoUN,SCajg1y9
+46,Beacon Ceramics Enterprises,Retail,Receiver,100046,106,Savar Branch 3,"Savar, Dhaka",1349,Ashik Akter,Staff,Regional,W2NZmXns,SCajg1y9
+47,Global Logistics Group,Hospitality,Supplier,100047,107,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1350,Nusrat Talukder,CEO,Main (CEO),dAaoYigg,SC2pv8Do
+47,Global Logistics Group,Hospitality,Supplier,100047,107,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1351,Fahim Khan,Manager,Regional,8ofnkTDy,SC2pv8Do
+47,Global Logistics Group,Hospitality,Supplier,100047,107,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1352,Maliha Chowdhury,Staff,Regional,WQVvBfWk,SC2pv8Do
+47,Global Logistics Group,Hospitality,Supplier,100047,107,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1353,Sadia Hasan,Staff,Regional,iB7jygdD,SC2pv8Do
+47,Global Logistics Group,Hospitality,Supplier,100047,108,Nasirabad Branch 2,"Nasirabad, Chattogram",1354,Arnab Talukder,Manager,Regional,hn1pnmyB,SC2pv8Do
+47,Global Logistics Group,Hospitality,Supplier,100047,108,Nasirabad Branch 2,"Nasirabad, Chattogram",1355,Nadia Sarker,Staff,Regional,xBJCg4v1,SC2pv8Do
+47,Global Logistics Group,Hospitality,Supplier,100047,108,Nasirabad Branch 2,"Nasirabad, Chattogram",1356,Mim Siddiqui,Staff,Regional,44GVZQJA,SC2pv8Do
+47,Global Logistics Group,Hospitality,Supplier,100047,109,Cumilla Sadar Branch 3,"Cumilla Sadar, Cumilla",1357,Emon Mahmud,Manager,Regional,2zRZOdcf,SC2pv8Do
+47,Global Logistics Group,Hospitality,Supplier,100047,109,Cumilla Sadar Branch 3,"Cumilla Sadar, Cumilla",1358,Farhana Bhuiyan,Staff,Regional,7ywvkgZk,SC2pv8Do
+47,Global Logistics Group,Hospitality,Supplier,100047,109,Cumilla Sadar Branch 3,"Cumilla Sadar, Cumilla",1359,Fatin Bhuiyan,Staff,Regional,RhlVHS7O,SC2pv8Do
+48,Jamuna Resorts International,Factory,Both,100048,110,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1360,Tanvir Talukder,CEO,Main (CEO),K3SFAX2N,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,110,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1361,Imran Sarker,Manager,Regional,znY8XXLD,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,110,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1362,Sabina Talukder,Staff,Regional,1j45lvRm,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,110,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1363,Sabina Uddin,Staff,Regional,3I2SnFyB,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,111,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1364,Emon Bhuiyan,Manager,Regional,45sKMk02,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,111,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1365,Sabina Haque,Staff,Regional,islhRxVC,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,111,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1366,Tasnim Islam,Staff,Regional,czzzRf0k,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,112,Narayanganj Sadar Branch 3,"Narayanganj Sadar, Narayanganj",1367,Karim Jahan,Manager,Regional,xKlwaDzX,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,112,Narayanganj Sadar Branch 3,"Narayanganj Sadar, Narayanganj",1368,Sajid Alam,Staff,Regional,W4QESDhD,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,112,Narayanganj Sadar Branch 3,"Narayanganj Sadar, Narayanganj",1369,Fariha Roy,Staff,Regional,xuRm9hUK,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,113,Bogura Sadar Branch 4,"Bogura Sadar, Bogura",1370,Mehedi Sarker,Manager,Regional,TJp84Lwu,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,113,Bogura Sadar Branch 4,"Bogura Sadar, Bogura",1371,Rahim Alam,Staff,Regional,bK6fSsvI,SCTvgVZ3
+48,Jamuna Resorts International,Factory,Both,100048,113,Bogura Sadar Branch 4,"Bogura Sadar, Bogura",1372,Fariha Jahan,Staff,Regional,9BHPdR2G,SCTvgVZ3
+49,Jamuna Motors Holdings,Retail,Receiver,100049,114,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1373,Zarin Mahmud,CEO,Main (CEO),BFHoByqb,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,114,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1374,Shakib Siddiqui,Manager,Regional,BY2oHOqc,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,114,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1375,Imran Hasan,Staff,Regional,nL1OXvJX,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,114,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1376,Fatin Haque,Staff,Regional,oXs7oo0a,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,115,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1377,Lamia Mahmud,Manager,Regional,V76YpBAh,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,115,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1378,Rashed Sarker,Staff,Regional,ufpEAOUu,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,115,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1379,Maliha Rahman,Staff,Regional,n4m33iUt,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,116,Cumilla Sadar Branch 3,"Cumilla Sadar, Cumilla",1380,Rashed Akter,Manager,Regional,p9PJMcoT,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,116,Cumilla Sadar Branch 3,"Cumilla Sadar, Cumilla",1381,Arman Sarker,Staff,Regional,yuwlhwRM,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,116,Cumilla Sadar Branch 3,"Cumilla Sadar, Cumilla",1382,Nusrat Chowdhury,Staff,Regional,8iC6okei,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,117,Khalishpur Branch 4,"Khalishpur, Khulna",1383,Nadia Chowdhury,Manager,Regional,XpZJ4KzE,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,117,Khalishpur Branch 4,"Khalishpur, Khulna",1384,Rashed Das,Staff,Regional,jFokWR4q,SCkm5Xi2
+49,Jamuna Motors Holdings,Retail,Receiver,100049,117,Khalishpur Branch 4,"Khalishpur, Khulna",1385,Shamin Siddiqui,Staff,Regional,0CHeLcgF,SCkm5Xi2
+50,Pacific Hospitality Enterprises,Hospitality,Supplier,100050,118,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1386,Ashik Hasan,CEO,Main (CEO),DbGks1Gd,SCjLpQHs
+50,Pacific Hospitality Enterprises,Hospitality,Supplier,100050,118,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1387,Rifat Uddin,Manager,Regional,9ZZoykKy,SCjLpQHs
+50,Pacific Hospitality Enterprises,Hospitality,Supplier,100050,118,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1388,Rafiq Uddin,Staff,Regional,bZAsdj0R,SCjLpQHs
+50,Pacific Hospitality Enterprises,Hospitality,Supplier,100050,118,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1389,Nabila Mahmud,Staff,Regional,QvjfA6MF,SCjLpQHs
+50,Pacific Hospitality Enterprises,Hospitality,Supplier,100050,119,Nasirabad Branch 2,"Nasirabad, Chattogram",1390,Rahim Uddin,Manager,Regional,Qymr9Pxi,SCjLpQHs
+50,Pacific Hospitality Enterprises,Hospitality,Supplier,100050,119,Nasirabad Branch 2,"Nasirabad, Chattogram",1391,Sumaiya Bhuiyan,Staff,Regional,on3K1ZdH,SCjLpQHs
+50,Pacific Hospitality Enterprises,Hospitality,Supplier,100050,119,Nasirabad Branch 2,"Nasirabad, Chattogram",1392,Rifat Hasan,Staff,Regional,QJ7LB3F0,SCjLpQHs
+50,Pacific Hospitality Enterprises,Hospitality,Supplier,100050,120,Motijheel Branch 3,"Motijheel, Dhaka",1393,Tanvir Islam,Manager,Regional,eYEO7dpd,SCjLpQHs
+50,Pacific Hospitality Enterprises,Hospitality,Supplier,100050,120,Motijheel Branch 3,"Motijheel, Dhaka",1394,Tasnim Haque,Staff,Regional,C7974GLU,SCjLpQHs
+50,Pacific Hospitality Enterprises,Hospitality,Supplier,100050,120,Motijheel Branch 3,"Motijheel, Dhaka",1395,Hasib Roy,Staff,Regional,gBOoJiMl,SCjLpQHs
+51,Southern Supply Enterprises,Factory,Both,100051,121,Nasirabad Main Branch,"Nasirabad, Chattogram",1396,Hasib Islam,CEO,Main (CEO),qbnrlArT,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,121,Nasirabad Main Branch,"Nasirabad, Chattogram",1397,Kamrul Jahan,Manager,Regional,KRtZYCUt,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,121,Nasirabad Main Branch,"Nasirabad, Chattogram",1398,Hasib Bhuiyan,Staff,Regional,WiiQ4uJA,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,121,Nasirabad Main Branch,"Nasirabad, Chattogram",1399,Tanvir Hossain,Staff,Regional,RJo0aWbw,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,122,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1400,Fatin Das,Manager,Regional,WwJg9zpT,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,122,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1401,Kamrul Karim,Staff,Regional,PhhZAexg,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,122,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1402,Mahmud Hasan,Staff,Regional,3ZTJQXKM,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,123,Gazipur Sadar Branch 3,"Gazipur Sadar, Gazipur",1403,Shakib Haque,Manager,Regional,1hwpm41H,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,123,Gazipur Sadar Branch 3,"Gazipur Sadar, Gazipur",1404,Farhana Jahan,Staff,Regional,RfVDyK9h,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,123,Gazipur Sadar Branch 3,"Gazipur Sadar, Gazipur",1405,Fahim Hossain,Staff,Regional,06cAhIi8,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,124,Bogura Sadar Branch 4,"Bogura Sadar, Bogura",1406,Tarek Hossain,Manager,Regional,UgslmFZa,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,124,Bogura Sadar Branch 4,"Bogura Sadar, Bogura",1407,Rifat Roy,Staff,Regional,2WSJFfup,SCzVaT16
+51,Southern Supply Enterprises,Factory,Both,100051,124,Bogura Sadar Branch 4,"Bogura Sadar, Bogura",1408,Fahim Karim,Staff,Regional,oqBhmitQ,SCzVaT16
+52,Pacific Ceramics Holdings,Retail,Receiver,100052,125,Agrabad Main Branch,"Agrabad, Chattogram",1409,Anika Chowdhury,CEO,Main (CEO),RHkfgU7z,SCGxrTEe
+52,Pacific Ceramics Holdings,Retail,Receiver,100052,125,Agrabad Main Branch,"Agrabad, Chattogram",1410,Hasib Chowdhury,Manager,Regional,kWC3LyAK,SCGxrTEe
+52,Pacific Ceramics Holdings,Retail,Receiver,100052,125,Agrabad Main Branch,"Agrabad, Chattogram",1411,Jubayer Khan,Staff,Regional,Z1FxYBbi,SCGxrTEe
+52,Pacific Ceramics Holdings,Retail,Receiver,100052,125,Agrabad Main Branch,"Agrabad, Chattogram",1412,Shakib Haque,Staff,Regional,lKFjkAvd,SCGxrTEe
+53,Dhaka Industries Ltd.,Hospitality,Supplier,100053,126,Banani Main Branch,"Banani, Dhaka",1413,Tarek Mahmud,CEO,Main (CEO),tkXbwllr,SCMlOlc7
+53,Dhaka Industries Ltd.,Hospitality,Supplier,100053,126,Banani Main Branch,"Banani, Dhaka",1414,Mahmud Akter,Manager,Regional,KS7yfXm9,SCMlOlc7
+53,Dhaka Industries Ltd.,Hospitality,Supplier,100053,126,Banani Main Branch,"Banani, Dhaka",1415,Rahim Bhuiyan,Staff,Regional,DNNAEbL1,SCMlOlc7
+53,Dhaka Industries Ltd.,Hospitality,Supplier,100053,126,Banani Main Branch,"Banani, Dhaka",1416,Lamia Uddin,Staff,Regional,pAufDHnJ,SCMlOlc7
+53,Dhaka Industries Ltd.,Hospitality,Supplier,100053,127,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1417,Arnab Chowdhury,Manager,Regional,aq3xaziE,SCMlOlc7
+53,Dhaka Industries Ltd.,Hospitality,Supplier,100053,127,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1418,Nadia Jahan,Staff,Regional,Yezd86PF,SCMlOlc7
+53,Dhaka Industries Ltd.,Hospitality,Supplier,100053,127,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1419,Tanvir Karim,Staff,Regional,2WgxUvqh,SCMlOlc7
+54,Crescent Foods Enterprises,Factory,Both,100054,128,Khalishpur Main Branch,"Khalishpur, Khulna",1420,Fahim Jahan,CEO,Main (CEO),c89fsoFS,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,128,Khalishpur Main Branch,"Khalishpur, Khulna",1421,Lamia Akter,Manager,Regional,Xi4msnMO,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,128,Khalishpur Main Branch,"Khalishpur, Khulna",1422,Anika Alam,Staff,Regional,Jiztimda,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,128,Khalishpur Main Branch,"Khalishpur, Khulna",1423,Rifat Siddiqui,Staff,Regional,ITZsoE32,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,129,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1424,Sadia Roy,Manager,Regional,sD9dZulV,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,129,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1425,Zarin Ahmed,Staff,Regional,cv36wXKF,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,129,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1426,Mehedi Siddiqui,Staff,Regional,nlPir4LB,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,130,Motijheel Branch 3,"Motijheel, Dhaka",1427,Jubayer Islam,Manager,Regional,tQD31leW,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,130,Motijheel Branch 3,"Motijheel, Dhaka",1428,Ashik Jahan,Staff,Regional,UgMqegrC,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,130,Motijheel Branch 3,"Motijheel, Dhaka",1429,Shamin Bhuiyan,Staff,Regional,zkWup4lV,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,131,Savar Branch 4,"Savar, Dhaka",1430,Sadia Akter,Manager,Regional,2jDBoVh3,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,131,Savar Branch 4,"Savar, Dhaka",1431,Fariha Ahmed,Staff,Regional,2xjmyYZB,SCwoPAVx
+54,Crescent Foods Enterprises,Factory,Both,100054,131,Savar Branch 4,"Savar, Dhaka",1432,Shamin Khan,Staff,Regional,j9yFAvUC,SCwoPAVx
+55,Royal Builders Network,Retail,Receiver,100055,132,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1433,Tasnim Hossain,CEO,Main (CEO),Hf72LyIp,SCdWz24b
+55,Royal Builders Network,Retail,Receiver,100055,132,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1434,Arnab Rahman,Manager,Regional,7VdfbvAH,SCdWz24b
+55,Royal Builders Network,Retail,Receiver,100055,132,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1435,Tanvir Akter,Staff,Regional,SjkUGqm5,SCdWz24b
+55,Royal Builders Network,Retail,Receiver,100055,132,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1436,Mim Talukder,Staff,Regional,ASmc9AdJ,SCdWz24b
+55,Royal Builders Network,Retail,Receiver,100055,133,Gazipur Sadar Branch 2,"Gazipur Sadar, Gazipur",1437,Ashik Bhuiyan,Manager,Regional,SJw45lHK,SCdWz24b
+55,Royal Builders Network,Retail,Receiver,100055,133,Gazipur Sadar Branch 2,"Gazipur Sadar, Gazipur",1438,Mim Akter,Staff,Regional,7s5ZIFLZ,SCdWz24b
+55,Royal Builders Network,Retail,Receiver,100055,133,Gazipur Sadar Branch 2,"Gazipur Sadar, Gazipur",1439,Karim Haque,Staff,Regional,0zzWb02U,SCdWz24b
+56,Southern Motors Enterprises,Hospitality,Supplier,100056,134,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1440,Mim Ahmed,CEO,Main (CEO),KOOh3VM6,SC77GTgV
+56,Southern Motors Enterprises,Hospitality,Supplier,100056,134,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1441,Sajid Das,Manager,Regional,oiuBeztP,SC77GTgV
+56,Southern Motors Enterprises,Hospitality,Supplier,100056,134,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1442,Fatin Siddiqui,Staff,Regional,4BOcLSb7,SC77GTgV
+56,Southern Motors Enterprises,Hospitality,Supplier,100056,134,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1443,Sharmin Akter,Staff,Regional,CE6LMlFA,SC77GTgV
+56,Southern Motors Enterprises,Hospitality,Supplier,100056,135,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1444,Nabila Hossain,Manager,Regional,22Pf4beC,SC77GTgV
+56,Southern Motors Enterprises,Hospitality,Supplier,100056,135,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1445,Rifat Khan,Staff,Regional,KvFetdrh,SC77GTgV
+56,Southern Motors Enterprises,Hospitality,Supplier,100056,135,Mirpur-10 Branch 2,"Mirpur-10, Dhaka",1446,Tasnim Chowdhury,Staff,Regional,uk5oPovW,SC77GTgV
+57,Jamuna Electronics Network,Factory,Both,100057,136,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1447,Tania Mahmud,CEO,Main (CEO),hilxrzMR,SCDbxMGq
+57,Jamuna Electronics Network,Factory,Both,100057,136,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1448,Mehedi Sarker,Manager,Regional,6Xun9aMo,SCDbxMGq
+57,Jamuna Electronics Network,Factory,Both,100057,136,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1449,Fariha Hossain,Staff,Regional,32bOslCW,SCDbxMGq
+57,Jamuna Electronics Network,Factory,Both,100057,136,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1450,Tania Ahmed,Staff,Regional,ZExJqO7M,SCDbxMGq
+57,Jamuna Electronics Network,Factory,Both,100057,137,Agrabad Branch 2,"Agrabad, Chattogram",1451,Tania Karim,Manager,Regional,C816Pe9J,SCDbxMGq
+57,Jamuna Electronics Network,Factory,Both,100057,137,Agrabad Branch 2,"Agrabad, Chattogram",1452,Arnab Ahmed,Staff,Regional,3FKmlIcW,SCDbxMGq
+57,Jamuna Electronics Network,Factory,Both,100057,137,Agrabad Branch 2,"Agrabad, Chattogram",1453,Shuvo Haque,Staff,Regional,8jtsGY0l,SCDbxMGq
+58,Silver Resorts Enterprises,Retail,Receiver,100058,138,Savar Main Branch,"Savar, Dhaka",1454,Nabila Siddiqui,CEO,Main (CEO),PqLKFlmc,SCxKq8G6
+58,Silver Resorts Enterprises,Retail,Receiver,100058,138,Savar Main Branch,"Savar, Dhaka",1455,Nadia Islam,Manager,Regional,cN3WD7HH,SCxKq8G6
+58,Silver Resorts Enterprises,Retail,Receiver,100058,138,Savar Main Branch,"Savar, Dhaka",1456,Emon Jahan,Staff,Regional,n5a4eamt,SCxKq8G6
+58,Silver Resorts Enterprises,Retail,Receiver,100058,138,Savar Main Branch,"Savar, Dhaka",1457,Mim Das,Staff,Regional,4ODVGHcN,SCxKq8G6
+58,Silver Resorts Enterprises,Retail,Receiver,100058,139,Khalishpur Branch 2,"Khalishpur, Khulna",1458,Mim Jahan,Manager,Regional,YdPa4a3b,SCxKq8G6
+58,Silver Resorts Enterprises,Retail,Receiver,100058,139,Khalishpur Branch 2,"Khalishpur, Khulna",1459,Mehedi Akter,Staff,Regional,oIKze17L,SCxKq8G6
+58,Silver Resorts Enterprises,Retail,Receiver,100058,139,Khalishpur Branch 2,"Khalishpur, Khulna",1460,Arnab Hossain,Staff,Regional,AmLnSUqb,SCxKq8G6
+58,Silver Resorts Enterprises,Retail,Receiver,100058,140,Agrabad Branch 3,"Agrabad, Chattogram",1461,Emon Talukder,Manager,Regional,j5RFwEVw,SCxKq8G6
+58,Silver Resorts Enterprises,Retail,Receiver,100058,140,Agrabad Branch 3,"Agrabad, Chattogram",1462,Sharmin Ahmed,Staff,Regional,ZoOyWUps,SCxKq8G6
+58,Silver Resorts Enterprises,Retail,Receiver,100058,140,Agrabad Branch 3,"Agrabad, Chattogram",1463,Anika Uddin,Staff,Regional,NHWZyDnV,SCxKq8G6
+59,Beacon Mart Co.,Hospitality,Supplier,100059,141,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1464,Zarin Akter,CEO,Main (CEO),f5Nx2Dml,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,141,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1465,Ashik Mahmud,Manager,Regional,CVX4KKAK,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,141,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1466,Tania Rahman,Staff,Regional,Xqh3gZdz,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,141,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1467,Farhana Siddiqui,Staff,Regional,ioe5418q,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,142,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1468,Shamin Haque,Manager,Regional,CFFN672w,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,142,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1469,Tania Rahman,Staff,Regional,ZgMeLyII,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,142,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1470,Lamia Khan,Staff,Regional,DLxuOLTY,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,143,Agrabad Branch 3,"Agrabad, Chattogram",1471,Rahim Das,Manager,Regional,40DXaEdc,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,143,Agrabad Branch 3,"Agrabad, Chattogram",1472,Jubayer Sarker,Staff,Regional,4clcKDTH,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,143,Agrabad Branch 3,"Agrabad, Chattogram",1473,Shamin Alam,Staff,Regional,2fyinaLB,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,144,Khalishpur Branch 4,"Khalishpur, Khulna",1474,Jubayer Haque,Manager,Regional,O1jvvP4B,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,144,Khalishpur Branch 4,"Khalishpur, Khulna",1475,Nusrat Uddin,Staff,Regional,xWQXCJ6s,SCwdnA1B
+59,Beacon Mart Co.,Hospitality,Supplier,100059,144,Khalishpur Branch 4,"Khalishpur, Khulna",1476,Nabila Das,Staff,Regional,D6fX7KQ2,SCwdnA1B
+60,Horizon Mart Co.,Factory,Both,100060,145,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1477,Zarin Chowdhury,CEO,Main (CEO),qg7P9n9p,SCwR5e1v
+60,Horizon Mart Co.,Factory,Both,100060,145,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1478,Emon Talukder,Manager,Regional,404pti8U,SCwR5e1v
+60,Horizon Mart Co.,Factory,Both,100060,145,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1479,Tanvir Hasan,Staff,Regional,9JiESs6i,SCwR5e1v
+60,Horizon Mart Co.,Factory,Both,100060,145,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1480,Rifat Akter,Staff,Regional,IP9UAEgU,SCwR5e1v
+61,Summit Mart Solutions,Retail,Receiver,100061,146,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1481,Fariha Hossain,CEO,Main (CEO),0UtwDI2r,SCA0j3k1
+61,Summit Mart Solutions,Retail,Receiver,100061,146,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1482,Rafiq Khan,Manager,Regional,jshkda44,SCA0j3k1
+61,Summit Mart Solutions,Retail,Receiver,100061,146,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1483,Naim Khan,Staff,Regional,sOhw7WGp,SCA0j3k1
+61,Summit Mart Solutions,Retail,Receiver,100061,146,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1484,Nabila Sarker,Staff,Regional,khaxwwl7,SCA0j3k1
+61,Summit Mart Solutions,Retail,Receiver,100061,147,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1485,Zarin Akter,Manager,Regional,gXaPegdI,SCA0j3k1
+61,Summit Mart Solutions,Retail,Receiver,100061,147,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1486,Rifat Islam,Staff,Regional,jhoNTH3Z,SCA0j3k1
+61,Summit Mart Solutions,Retail,Receiver,100061,147,Narayanganj Sadar Branch 2,"Narayanganj Sadar, Narayanganj",1487,Arman Talukder,Staff,Regional,Ge3mitc9,SCA0j3k1
+61,Summit Mart Solutions,Retail,Receiver,100061,148,Banani Branch 3,"Banani, Dhaka",1488,Fariha Rahman,Manager,Regional,xr7KvCLF,SCA0j3k1
+61,Summit Mart Solutions,Retail,Receiver,100061,148,Banani Branch 3,"Banani, Dhaka",1489,Sajid Mahmud,Staff,Regional,KAytRDS4,SCA0j3k1
+61,Summit Mart Solutions,Retail,Receiver,100061,148,Banani Branch 3,"Banani, Dhaka",1490,Nusrat Akter,Staff,Regional,blyq8DIW,SCA0j3k1
+62,Silver Pharma Co.,Hospitality,Supplier,100062,149,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1491,Sumaiya Jahan,CEO,Main (CEO),q5Vj8OXm,SCRR8Dtk
+62,Silver Pharma Co.,Hospitality,Supplier,100062,149,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1492,Mehedi Khan,Manager,Regional,jhZc2NBu,SCRR8Dtk
+62,Silver Pharma Co.,Hospitality,Supplier,100062,149,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1493,Jubayer Sarker,Staff,Regional,6nz0jLYl,SCRR8Dtk
+62,Silver Pharma Co.,Hospitality,Supplier,100062,149,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1494,Nusrat Karim,Staff,Regional,BU48O7AW,SCRR8Dtk
+62,Silver Pharma Co.,Hospitality,Supplier,100062,150,Agrabad Branch 2,"Agrabad, Chattogram",1495,Nabila Siddiqui,Manager,Regional,ltzEhFyi,SCRR8Dtk
+62,Silver Pharma Co.,Hospitality,Supplier,100062,150,Agrabad Branch 2,"Agrabad, Chattogram",1496,Nabila Rahman,Staff,Regional,NY3Zjw5H,SCRR8Dtk
+62,Silver Pharma Co.,Hospitality,Supplier,100062,150,Agrabad Branch 2,"Agrabad, Chattogram",1497,Tarek Ahmed,Staff,Regional,sPoZnhN6,SCRR8Dtk
+62,Silver Pharma Co.,Hospitality,Supplier,100062,151,Gulshan-2 Branch 3,"Gulshan-2, Dhaka",1498,Rahim Talukder,Manager,Regional,uUZ5HStc,SCRR8Dtk
+62,Silver Pharma Co.,Hospitality,Supplier,100062,151,Gulshan-2 Branch 3,"Gulshan-2, Dhaka",1499,Emon Karim,Staff,Regional,lRfCyerX,SCRR8Dtk
+62,Silver Pharma Co.,Hospitality,Supplier,100062,151,Gulshan-2 Branch 3,"Gulshan-2, Dhaka",1500,Rashed Siddiqui,Staff,Regional,cvcbc5NA,SCRR8Dtk
+63,Delta Resorts International,Factory,Both,100063,152,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1501,Naim Talukder,CEO,Main (CEO),f8Hrsvgl,SCniTDWi
+63,Delta Resorts International,Factory,Both,100063,152,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1502,Kamrul Islam,Manager,Regional,lKlkLpVl,SCniTDWi
+63,Delta Resorts International,Factory,Both,100063,152,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1503,Karim Karim,Staff,Regional,WNezJJEx,SCniTDWi
+63,Delta Resorts International,Factory,Both,100063,152,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1504,Mahmud Khan,Staff,Regional,wz3C7OP5,SCniTDWi
+64,Padma Hardware Network,Retail,Receiver,100064,153,Zindabazar Main Branch,"Zindabazar, Sylhet",1505,Rashed Talukder,CEO,Main (CEO),ihrPR2xT,SClE4Nzg
+64,Padma Hardware Network,Retail,Receiver,100064,153,Zindabazar Main Branch,"Zindabazar, Sylhet",1506,Arnab Ahmed,Manager,Regional,sGtOomBH,SClE4Nzg
+64,Padma Hardware Network,Retail,Receiver,100064,153,Zindabazar Main Branch,"Zindabazar, Sylhet",1507,Sumaiya Roy,Staff,Regional,LtTS3SM3,SClE4Nzg
+64,Padma Hardware Network,Retail,Receiver,100064,153,Zindabazar Main Branch,"Zindabazar, Sylhet",1508,Shamin Rahman,Staff,Regional,EH4iFWcr,SClE4Nzg
+65,Jamuna Exports International,Hospitality,Supplier,100065,154,Agrabad Main Branch,"Agrabad, Chattogram",1509,Rifat Jahan,CEO,Main (CEO),qoVNmBqH,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,154,Agrabad Main Branch,"Agrabad, Chattogram",1510,Shakib Das,Manager,Regional,YnFWqMsX,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,154,Agrabad Main Branch,"Agrabad, Chattogram",1511,Nusrat Haque,Staff,Regional,a5VvBMvL,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,154,Agrabad Main Branch,"Agrabad, Chattogram",1512,Emon Haque,Staff,Regional,XTrm2HgU,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,155,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1513,Karim Talukder,Manager,Regional,DQAn6F0I,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,155,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1514,Rifat Akter,Staff,Regional,Lc3ZjNdi,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,155,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1515,Sadia Rahman,Staff,Regional,gflDWMns,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,156,Gazipur Sadar Branch 3,"Gazipur Sadar, Gazipur",1516,Mahmud Hossain,Manager,Regional,F9o0zjht,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,156,Gazipur Sadar Branch 3,"Gazipur Sadar, Gazipur",1517,Fahim Khan,Staff,Regional,GdzCXXYD,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,156,Gazipur Sadar Branch 3,"Gazipur Sadar, Gazipur",1518,Shamin Rahman,Staff,Regional,z06nY8O0,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,157,Savar Branch 4,"Savar, Dhaka",1519,Sharmin Akter,Manager,Regional,8hX17Kmm,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,157,Savar Branch 4,"Savar, Dhaka",1520,Shamin Akter,Staff,Regional,pPKsC2ph,SCMGAdnS
+65,Jamuna Exports International,Hospitality,Supplier,100065,157,Savar Branch 4,"Savar, Dhaka",1521,Nadia Karim,Staff,Regional,EDDUFz2M,SCMGAdnS
+66,Pacific Logistics Ltd.,Factory,Both,100066,158,Nasirabad Main Branch,"Nasirabad, Chattogram",1522,Sabina Roy,CEO,Main (CEO),0UrCY3lK,SCvNoAmM
+66,Pacific Logistics Ltd.,Factory,Both,100066,158,Nasirabad Main Branch,"Nasirabad, Chattogram",1523,Sajid Bhuiyan,Manager,Regional,zi8TdwSC,SCvNoAmM
+66,Pacific Logistics Ltd.,Factory,Both,100066,158,Nasirabad Main Branch,"Nasirabad, Chattogram",1524,Tanvir Haque,Staff,Regional,I2nTTfav,SCvNoAmM
+66,Pacific Logistics Ltd.,Factory,Both,100066,158,Nasirabad Main Branch,"Nasirabad, Chattogram",1525,Sadia Alam,Staff,Regional,e4tiTB31,SCvNoAmM
+66,Pacific Logistics Ltd.,Factory,Both,100066,159,Banani Branch 2,"Banani, Dhaka",1526,Tanvir Chowdhury,Manager,Regional,dGo1vQUa,SCvNoAmM
+66,Pacific Logistics Ltd.,Factory,Both,100066,159,Banani Branch 2,"Banani, Dhaka",1527,Fariha Khan,Staff,Regional,WnuzAlLb,SCvNoAmM
+66,Pacific Logistics Ltd.,Factory,Both,100066,159,Banani Branch 2,"Banani, Dhaka",1528,Fariha Roy,Staff,Regional,ZJoal1Zq,SCvNoAmM
+67,Royal Apparel Holdings,Retail,Receiver,100067,160,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1529,Rashed Karim,CEO,Main (CEO),pSFJY9Km,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,160,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1530,Fariha Khan,Manager,Regional,aR4jxGH1,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,160,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1531,Sabina Roy,Staff,Regional,eXuYfFag,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,160,Bogura Sadar Main Branch,"Bogura Sadar, Bogura",1532,Rafiq Hossain,Staff,Regional,wL4tAE6e,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,161,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1533,Tasnim Jahan,Manager,Regional,llYSAwvz,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,161,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1534,Anika Roy,Staff,Regional,1GE5BgJJ,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,161,Marine Drive Branch 2,"Marine Drive, Coxs Bazar",1535,Anika Uddin,Staff,Regional,Y9v9JKcG,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,162,Agrabad Branch 3,"Agrabad, Chattogram",1536,Hasib Hossain,Manager,Regional,HEodaTBk,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,162,Agrabad Branch 3,"Agrabad, Chattogram",1537,Fariha Mahmud,Staff,Regional,XD9hrn37,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,162,Agrabad Branch 3,"Agrabad, Chattogram",1538,Ashik Hasan,Staff,Regional,ivHUov6i,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,163,Mymensingh Sadar Branch 4,"Mymensingh Sadar, Mymensingh",1539,Shamin Chowdhury,Manager,Regional,boTuXtMB,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,163,Mymensingh Sadar Branch 4,"Mymensingh Sadar, Mymensingh",1540,Sajid Ahmed,Staff,Regional,UZPbPmP7,SCPrm3kx
+67,Royal Apparel Holdings,Retail,Receiver,100067,163,Mymensingh Sadar Branch 4,"Mymensingh Sadar, Mymensingh",1541,Arman Sarker,Staff,Regional,MpWYWwP4,SCPrm3kx
+68,Global Retail Group,Hospitality,Supplier,100068,164,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1542,Emon Haque,CEO,Main (CEO),Ldas8bEl,SCZoEniv
+68,Global Retail Group,Hospitality,Supplier,100068,164,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1543,Sabina Bhuiyan,Manager,Regional,DAKFl5np,SCZoEniv
+68,Global Retail Group,Hospitality,Supplier,100068,164,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1544,Fariha Bhuiyan,Staff,Regional,I37kW27H,SCZoEniv
+68,Global Retail Group,Hospitality,Supplier,100068,164,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1545,Mehedi Roy,Staff,Regional,wJZoOTgq,SCZoEniv
+69,Sundarban Textiles International,Factory,Both,100069,165,Agrabad Main Branch,"Agrabad, Chattogram",1546,Mehedi Haque,CEO,Main (CEO),rKtSvRaK,SCemTImG
+69,Sundarban Textiles International,Factory,Both,100069,165,Agrabad Main Branch,"Agrabad, Chattogram",1547,Jubayer Khan,Manager,Regional,KUL3mORC,SCemTImG
+69,Sundarban Textiles International,Factory,Both,100069,165,Agrabad Main Branch,"Agrabad, Chattogram",1548,Mehedi Roy,Staff,Regional,8ZNNb9d6,SCemTImG
+69,Sundarban Textiles International,Factory,Both,100069,165,Agrabad Main Branch,"Agrabad, Chattogram",1549,Karim Islam,Staff,Regional,y5P3ujkZ,SCemTImG
+70,Jamuna Retail Enterprises,Retail,Receiver,100070,166,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1550,Mehedi Das,CEO,Main (CEO),dmHKCl9n,SCCtCRmU
+70,Jamuna Retail Enterprises,Retail,Receiver,100070,166,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1551,Ashik Haque,Manager,Regional,8jSklA38,SCCtCRmU
+70,Jamuna Retail Enterprises,Retail,Receiver,100070,166,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1552,Tania Mahmud,Staff,Regional,BXJAaQW8,SCCtCRmU
+70,Jamuna Retail Enterprises,Retail,Receiver,100070,166,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1553,Rafiq Islam,Staff,Regional,gTa6KFns,SCCtCRmU
+70,Jamuna Retail Enterprises,Retail,Receiver,100070,167,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1554,Tarek Haque,Manager,Regional,8V7naAj5,SCCtCRmU
+70,Jamuna Retail Enterprises,Retail,Receiver,100070,167,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1555,Shakib Siddiqui,Staff,Regional,ZshQ2Kmr,SCCtCRmU
+70,Jamuna Retail Enterprises,Retail,Receiver,100070,167,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1556,Tanvir Ahmed,Staff,Regional,W5Yg8Klg,SCCtCRmU
+70,Jamuna Retail Enterprises,Retail,Receiver,100070,168,Nasirabad Branch 3,"Nasirabad, Chattogram",1557,Rashed Rahman,Manager,Regional,PzHrkoER,SCCtCRmU
+70,Jamuna Retail Enterprises,Retail,Receiver,100070,168,Nasirabad Branch 3,"Nasirabad, Chattogram",1558,Nabila Talukder,Staff,Regional,BEhJWrb5,SCCtCRmU
+70,Jamuna Retail Enterprises,Retail,Receiver,100070,168,Nasirabad Branch 3,"Nasirabad, Chattogram",1559,Rafiq Khan,Staff,Regional,GZV90iPl,SCCtCRmU
+71,Meghna Builders Solutions,Hospitality,Supplier,100071,169,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1560,Fariha Alam,CEO,Main (CEO),VfNyQa3x,SCJ9UorF
+71,Meghna Builders Solutions,Hospitality,Supplier,100071,169,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1561,Fahim Ahmed,Manager,Regional,1Q1aZfH4,SCJ9UorF
+71,Meghna Builders Solutions,Hospitality,Supplier,100071,169,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1562,Ashik Mahmud,Staff,Regional,pPcjx2vW,SCJ9UorF
+71,Meghna Builders Solutions,Hospitality,Supplier,100071,169,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1563,Tanvir Roy,Staff,Regional,BYlY0kpH,SCJ9UorF
+71,Meghna Builders Solutions,Hospitality,Supplier,100071,170,Gulshan-2 Branch 2,"Gulshan-2, Dhaka",1564,Naim Roy,Manager,Regional,z2aThPpf,SCJ9UorF
+71,Meghna Builders Solutions,Hospitality,Supplier,100071,170,Gulshan-2 Branch 2,"Gulshan-2, Dhaka",1565,Tania Islam,Staff,Regional,AUBUsSwY,SCJ9UorF
+71,Meghna Builders Solutions,Hospitality,Supplier,100071,170,Gulshan-2 Branch 2,"Gulshan-2, Dhaka",1566,Sharmin Sarker,Staff,Regional,Bc1v4sln,SCJ9UorF
+72,Vertex Apparel Holdings,Factory,Both,100072,171,Savar Main Branch,"Savar, Dhaka",1567,Nusrat Jahan,CEO,Main (CEO),F8oxej6O,SCk8tiAH
+72,Vertex Apparel Holdings,Factory,Both,100072,171,Savar Main Branch,"Savar, Dhaka",1568,Nabila Sarker,Manager,Regional,B0dBNX0Z,SCk8tiAH
+72,Vertex Apparel Holdings,Factory,Both,100072,171,Savar Main Branch,"Savar, Dhaka",1569,Lamia Ahmed,Staff,Regional,tpIviOId,SCk8tiAH
+72,Vertex Apparel Holdings,Factory,Both,100072,171,Savar Main Branch,"Savar, Dhaka",1570,Lamia Rahman,Staff,Regional,aYidalR9,SCk8tiAH
+72,Vertex Apparel Holdings,Factory,Both,100072,172,Banani Branch 2,"Banani, Dhaka",1571,Fatin Uddin,Manager,Regional,S7jPTjHd,SCk8tiAH
+72,Vertex Apparel Holdings,Factory,Both,100072,172,Banani Branch 2,"Banani, Dhaka",1572,Kamrul Karim,Staff,Regional,9lf0fb92,SCk8tiAH
+72,Vertex Apparel Holdings,Factory,Both,100072,172,Banani Branch 2,"Banani, Dhaka",1573,Maliha Rahman,Staff,Regional,qB3RFUwQ,SCk8tiAH
+73,Green Trading Ltd.,Retail,Receiver,100073,173,Khalishpur Main Branch,"Khalishpur, Khulna",1574,Arnab Ahmed,CEO,Main (CEO),LzMMxiDH,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,173,Khalishpur Main Branch,"Khalishpur, Khulna",1575,Shuvo Bhuiyan,Manager,Regional,yClL0gsv,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,173,Khalishpur Main Branch,"Khalishpur, Khulna",1576,Ashik Rahman,Staff,Regional,POmXiS4E,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,173,Khalishpur Main Branch,"Khalishpur, Khulna",1577,Sharmin Mahmud,Staff,Regional,AmpARM10,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,174,Shaheb Bazar Branch 2,"Shaheb Bazar, Rajshahi",1578,Maliha Roy,Manager,Regional,QnsbyCzv,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,174,Shaheb Bazar Branch 2,"Shaheb Bazar, Rajshahi",1579,Arnab Talukder,Staff,Regional,ILLQkOlJ,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,174,Shaheb Bazar Branch 2,"Shaheb Bazar, Rajshahi",1580,Rafiq Sarker,Staff,Regional,j8X7J6LQ,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,175,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1581,Sabina Mahmud,Manager,Regional,4HdfOG6i,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,175,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1582,Arnab Karim,Staff,Regional,uMMfQ3Sa,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,175,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1583,Sajid Jahan,Staff,Regional,ozFvwzXQ,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,176,Gulshan-2 Branch 4,"Gulshan-2, Dhaka",1584,Nabila Akter,Manager,Regional,dFUagmin,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,176,Gulshan-2 Branch 4,"Gulshan-2, Dhaka",1585,Kamrul Das,Staff,Regional,NE2XHe1y,SCV9OVyn
+73,Green Trading Ltd.,Retail,Receiver,100073,176,Gulshan-2 Branch 4,"Gulshan-2, Dhaka",1586,Tarek Hossain,Staff,Regional,oF1NoEvi,SCV9OVyn
+74,Delta Textiles Group,Hospitality,Supplier,100074,177,Nasirabad Main Branch,"Nasirabad, Chattogram",1587,Rifat Khan,CEO,Main (CEO),tpEWr526,SC7LBpUG
+74,Delta Textiles Group,Hospitality,Supplier,100074,177,Nasirabad Main Branch,"Nasirabad, Chattogram",1588,Tarek Rahman,Manager,Regional,rkoTDl0s,SC7LBpUG
+74,Delta Textiles Group,Hospitality,Supplier,100074,177,Nasirabad Main Branch,"Nasirabad, Chattogram",1589,Mahmud Akter,Staff,Regional,AgddWJBf,SC7LBpUG
+74,Delta Textiles Group,Hospitality,Supplier,100074,177,Nasirabad Main Branch,"Nasirabad, Chattogram",1590,Jubayer Chowdhury,Staff,Regional,6UrZt1s9,SC7LBpUG
+75,Green Motors Holdings,Factory,Both,100075,178,Savar Main Branch,"Savar, Dhaka",1591,Rahim Siddiqui,CEO,Main (CEO),TXJsVCOM,SCGQCmTl
+75,Green Motors Holdings,Factory,Both,100075,178,Savar Main Branch,"Savar, Dhaka",1592,Hasib Karim,Manager,Regional,hVzShJZH,SCGQCmTl
+75,Green Motors Holdings,Factory,Both,100075,178,Savar Main Branch,"Savar, Dhaka",1593,Tania Siddiqui,Staff,Regional,bmEmuY3Y,SCGQCmTl
+75,Green Motors Holdings,Factory,Both,100075,178,Savar Main Branch,"Savar, Dhaka",1594,Zarin Das,Staff,Regional,Z9ivxpv4,SCGQCmTl
+75,Green Motors Holdings,Factory,Both,100075,179,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1595,Tasnim Talukder,Manager,Regional,c3CR4Zqx,SCGQCmTl
+75,Green Motors Holdings,Factory,Both,100075,179,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1596,Sumaiya Haque,Staff,Regional,DN8lVMPN,SCGQCmTl
+75,Green Motors Holdings,Factory,Both,100075,179,Dhanmondi Branch 2,"Dhanmondi, Dhaka",1597,Mahmud Chowdhury,Staff,Regional,5Al3Yn3I,SCGQCmTl
+75,Green Motors Holdings,Factory,Both,100075,180,Gulshan-2 Branch 3,"Gulshan-2, Dhaka",1598,Tarek Hasan,Manager,Regional,PppnawJC,SCGQCmTl
+75,Green Motors Holdings,Factory,Both,100075,180,Gulshan-2 Branch 3,"Gulshan-2, Dhaka",1599,Nadia Mahmud,Staff,Regional,xQsUKWyi,SCGQCmTl
+75,Green Motors Holdings,Factory,Both,100075,180,Gulshan-2 Branch 3,"Gulshan-2, Dhaka",1600,Lamia Hossain,Staff,Regional,bz80jD24,SCGQCmTl
+76,Metro Mart International,Retail,Receiver,100076,181,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1601,Rifat Bhuiyan,CEO,Main (CEO),CfFltUnt,SCHcGf1s
+76,Metro Mart International,Retail,Receiver,100076,181,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1602,Farhana Hasan,Manager,Regional,w1bqOiMj,SCHcGf1s
+76,Metro Mart International,Retail,Receiver,100076,181,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1603,Hasib Talukder,Staff,Regional,0z8fe9NV,SCHcGf1s
+76,Metro Mart International,Retail,Receiver,100076,181,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1604,Sabina Islam,Staff,Regional,3tfWmGpO,SCHcGf1s
+77,Golden Hardware Enterprises,Hospitality,Supplier,100077,182,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1605,Nadia Hossain,CEO,Main (CEO),kJysLD6P,SC0TUPQS
+77,Golden Hardware Enterprises,Hospitality,Supplier,100077,182,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1606,Sumaiya Das,Manager,Regional,xtst2wPZ,SC0TUPQS
+77,Golden Hardware Enterprises,Hospitality,Supplier,100077,182,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1607,Sajid Hasan,Staff,Regional,EwUVHEkL,SC0TUPQS
+77,Golden Hardware Enterprises,Hospitality,Supplier,100077,182,Mirpur-10 Main Branch,"Mirpur-10, Dhaka",1608,Sajid Talukder,Staff,Regional,OyvWgXy9,SC0TUPQS
+77,Golden Hardware Enterprises,Hospitality,Supplier,100077,183,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1609,Hasib Akter,Manager,Regional,5215pQWK,SC0TUPQS
+77,Golden Hardware Enterprises,Hospitality,Supplier,100077,183,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1610,Naim Chowdhury,Staff,Regional,NSeqCGk9,SC0TUPQS
+77,Golden Hardware Enterprises,Hospitality,Supplier,100077,183,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1611,Nadia Das,Staff,Regional,iWw4UdoV,SC0TUPQS
+77,Golden Hardware Enterprises,Hospitality,Supplier,100077,184,Savar Branch 3,"Savar, Dhaka",1612,Rashed Jahan,Manager,Regional,7pcWwSM2,SC0TUPQS
+77,Golden Hardware Enterprises,Hospitality,Supplier,100077,184,Savar Branch 3,"Savar, Dhaka",1613,Sharmin Hossain,Staff,Regional,qFwIukKL,SC0TUPQS
+77,Golden Hardware Enterprises,Hospitality,Supplier,100077,184,Savar Branch 3,"Savar, Dhaka",1614,Mahmud Hossain,Staff,Regional,KXdu3oks,SC0TUPQS
+78,Northern Motors Enterprises,Factory,Both,100078,185,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1615,Tanvir Ahmed,CEO,Main (CEO),1ZySBW0B,SCwuox3q
+78,Northern Motors Enterprises,Factory,Both,100078,185,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1616,Maliha Roy,Manager,Regional,jnhE8xak,SCwuox3q
+78,Northern Motors Enterprises,Factory,Both,100078,185,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1617,Shamin Bhuiyan,Staff,Regional,XxUCIdUB,SCwuox3q
+78,Northern Motors Enterprises,Factory,Both,100078,185,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1618,Shuvo Rahman,Staff,Regional,nwcUUQOo,SCwuox3q
+79,Northern Trading Group,Retail,Receiver,100079,186,Agrabad Main Branch,"Agrabad, Chattogram",1619,Lamia Akter,CEO,Main (CEO),BjLcHgzI,SCmTfAEp
+79,Northern Trading Group,Retail,Receiver,100079,186,Agrabad Main Branch,"Agrabad, Chattogram",1620,Shuvo Das,Manager,Regional,dGsiXv7y,SCmTfAEp
+79,Northern Trading Group,Retail,Receiver,100079,186,Agrabad Main Branch,"Agrabad, Chattogram",1621,Mehedi Islam,Staff,Regional,Aj9xzgv3,SCmTfAEp
+79,Northern Trading Group,Retail,Receiver,100079,186,Agrabad Main Branch,"Agrabad, Chattogram",1622,Kamrul Sarker,Staff,Regional,vjeSWLZL,SCmTfAEp
+79,Northern Trading Group,Retail,Receiver,100079,187,Khalishpur Branch 2,"Khalishpur, Khulna",1623,Shuvo Chowdhury,Manager,Regional,qv1ipU8U,SCmTfAEp
+79,Northern Trading Group,Retail,Receiver,100079,187,Khalishpur Branch 2,"Khalishpur, Khulna",1624,Sadia Islam,Staff,Regional,coZRHHJB,SCmTfAEp
+79,Northern Trading Group,Retail,Receiver,100079,187,Khalishpur Branch 2,"Khalishpur, Khulna",1625,Sumaiya Das,Staff,Regional,GEtMVGJB,SCmTfAEp
+79,Northern Trading Group,Retail,Receiver,100079,188,Zindabazar Branch 3,"Zindabazar, Sylhet",1626,Kamrul Uddin,Manager,Regional,YyCHqfnP,SCmTfAEp
+79,Northern Trading Group,Retail,Receiver,100079,188,Zindabazar Branch 3,"Zindabazar, Sylhet",1627,Fahim Mahmud,Staff,Regional,haullXtW,SCmTfAEp
+79,Northern Trading Group,Retail,Receiver,100079,188,Zindabazar Branch 3,"Zindabazar, Sylhet",1628,Rashed Jahan,Staff,Regional,LJ2od3Wp,SCmTfAEp
+80,Metro Fashion International,Hospitality,Supplier,100080,189,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1629,Nadia Uddin,CEO,Main (CEO),kUzgXstQ,SCstgT6S
+80,Metro Fashion International,Hospitality,Supplier,100080,189,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1630,Mehedi Hasan,Manager,Regional,OgZFemrt,SCstgT6S
+80,Metro Fashion International,Hospitality,Supplier,100080,189,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1631,Fariha Das,Staff,Regional,Qux53mff,SCstgT6S
+80,Metro Fashion International,Hospitality,Supplier,100080,189,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1632,Arnab Alam,Staff,Regional,mhZHe3q8,SCstgT6S
+80,Metro Fashion International,Hospitality,Supplier,100080,190,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1633,Rifat Das,Manager,Regional,20y7RBQm,SCstgT6S
+80,Metro Fashion International,Hospitality,Supplier,100080,190,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1634,Jubayer Sarker,Staff,Regional,0drsziP1,SCstgT6S
+80,Metro Fashion International,Hospitality,Supplier,100080,190,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1635,Rashed Jahan,Staff,Regional,AWI15avH,SCstgT6S
+81,Southern Supply Ltd.,Factory,Both,100081,191,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1636,Shamin Mahmud,CEO,Main (CEO),XIBTkWBB,SCKR4un1
+81,Southern Supply Ltd.,Factory,Both,100081,191,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1637,Rahim Karim,Manager,Regional,SkEjWonm,SCKR4un1
+81,Southern Supply Ltd.,Factory,Both,100081,191,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1638,Tasnim Ahmed,Staff,Regional,17KBzL9h,SCKR4un1
+81,Southern Supply Ltd.,Factory,Both,100081,191,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1639,Tania Hossain,Staff,Regional,lEOZhoV8,SCKR4un1
+82,Sundarban Fashion Ltd.,Retail,Receiver,100082,192,Savar Main Branch,"Savar, Dhaka",1640,Rifat Islam,CEO,Main (CEO),vWUvFYEU,SCcP2Jbc
+82,Sundarban Fashion Ltd.,Retail,Receiver,100082,192,Savar Main Branch,"Savar, Dhaka",1641,Shuvo Uddin,Manager,Regional,IYrpTGsw,SCcP2Jbc
+82,Sundarban Fashion Ltd.,Retail,Receiver,100082,192,Savar Main Branch,"Savar, Dhaka",1642,Sadia Haque,Staff,Regional,8PBsrYSw,SCcP2Jbc
+82,Sundarban Fashion Ltd.,Retail,Receiver,100082,192,Savar Main Branch,"Savar, Dhaka",1643,Tania Chowdhury,Staff,Regional,A9RgiZ22,SCcP2Jbc
+82,Sundarban Fashion Ltd.,Retail,Receiver,100082,193,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1644,Tarek Hasan,Manager,Regional,gKU9xUzS,SCcP2Jbc
+82,Sundarban Fashion Ltd.,Retail,Receiver,100082,193,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1645,Imran Khan,Staff,Regional,nUhXUyc5,SCcP2Jbc
+82,Sundarban Fashion Ltd.,Retail,Receiver,100082,193,Mymensingh Sadar Branch 2,"Mymensingh Sadar, Mymensingh",1646,Sadia Talukder,Staff,Regional,6gRLJ9Wk,SCcP2Jbc
+83,Green Pharma Ltd.,Hospitality,Supplier,100083,194,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1647,Nadia Das,CEO,Main (CEO),8T8IHu0S,SCc64FNd
+83,Green Pharma Ltd.,Hospitality,Supplier,100083,194,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1648,Tania Uddin,Manager,Regional,C71E9GMl,SCc64FNd
+83,Green Pharma Ltd.,Hospitality,Supplier,100083,194,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1649,Fariha Siddiqui,Staff,Regional,6FEQx6TV,SCc64FNd
+83,Green Pharma Ltd.,Hospitality,Supplier,100083,194,Marine Drive Main Branch,"Marine Drive, Coxs Bazar",1650,Rashed Chowdhury,Staff,Regional,CNm7AFvA,SCc64FNd
+83,Green Pharma Ltd.,Hospitality,Supplier,100083,195,Banani Branch 2,"Banani, Dhaka",1651,Tania Talukder,Manager,Regional,9hXQddtF,SCc64FNd
+83,Green Pharma Ltd.,Hospitality,Supplier,100083,195,Banani Branch 2,"Banani, Dhaka",1652,Nusrat Akter,Staff,Regional,7gJkMSUy,SCc64FNd
+83,Green Pharma Ltd.,Hospitality,Supplier,100083,195,Banani Branch 2,"Banani, Dhaka",1653,Nabila Uddin,Staff,Regional,RXAHDAb3,SCc64FNd
+84,Summit Foods Holdings,Factory,Both,100084,196,Agrabad Main Branch,"Agrabad, Chattogram",1654,Sabina Jahan,CEO,Main (CEO),Tm2rU3wa,SCDoYMSP
+84,Summit Foods Holdings,Factory,Both,100084,196,Agrabad Main Branch,"Agrabad, Chattogram",1655,Naim Khan,Manager,Regional,jBvw5rHD,SCDoYMSP
+84,Summit Foods Holdings,Factory,Both,100084,196,Agrabad Main Branch,"Agrabad, Chattogram",1656,Rifat Akter,Staff,Regional,65UyHrx7,SCDoYMSP
+84,Summit Foods Holdings,Factory,Both,100084,196,Agrabad Main Branch,"Agrabad, Chattogram",1657,Karim Ahmed,Staff,Regional,gJfy0da0,SCDoYMSP
+84,Summit Foods Holdings,Factory,Both,100084,197,Gazipur Sadar Branch 2,"Gazipur Sadar, Gazipur",1658,Naim Hossain,Manager,Regional,yxqcIsW2,SCDoYMSP
+84,Summit Foods Holdings,Factory,Both,100084,197,Gazipur Sadar Branch 2,"Gazipur Sadar, Gazipur",1659,Ashik Khan,Staff,Regional,Xdx05Hr2,SCDoYMSP
+84,Summit Foods Holdings,Factory,Both,100084,197,Gazipur Sadar Branch 2,"Gazipur Sadar, Gazipur",1660,Shamin Hossain,Staff,Regional,mOy5MXpT,SCDoYMSP
+85,Green Apparel Solutions,Retail,Receiver,100085,198,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1661,Anika Rahman,CEO,Main (CEO),vh8NF9RS,SCNBuOn4
+85,Green Apparel Solutions,Retail,Receiver,100085,198,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1662,Arnab Khan,Manager,Regional,q5AfdI77,SCNBuOn4
+85,Green Apparel Solutions,Retail,Receiver,100085,198,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1663,Hasib Mahmud,Staff,Regional,Cewf1dwZ,SCNBuOn4
+85,Green Apparel Solutions,Retail,Receiver,100085,198,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1664,Hasib Karim,Staff,Regional,w0r33YXj,SCNBuOn4
+86,Crescent Ceramics International,Hospitality,Supplier,100086,199,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1665,Shakib Mahmud,CEO,Main (CEO),2NFEJQ6s,SCcsIh8L
+86,Crescent Ceramics International,Hospitality,Supplier,100086,199,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1666,Rifat Das,Manager,Regional,omSg3flG,SCcsIh8L
+86,Crescent Ceramics International,Hospitality,Supplier,100086,199,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1667,Farhana Roy,Staff,Regional,LFBWajVx,SCcsIh8L
+86,Crescent Ceramics International,Hospitality,Supplier,100086,199,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1668,Tanvir Hasan,Staff,Regional,lTE3jmuQ,SCcsIh8L
+86,Crescent Ceramics International,Hospitality,Supplier,100086,200,Nasirabad Branch 2,"Nasirabad, Chattogram",1669,Kamrul Mahmud,Manager,Regional,Xbtsys1y,SCcsIh8L
+86,Crescent Ceramics International,Hospitality,Supplier,100086,200,Nasirabad Branch 2,"Nasirabad, Chattogram",1670,Ashik Karim,Staff,Regional,Ojx4pjUC,SCcsIh8L
+86,Crescent Ceramics International,Hospitality,Supplier,100086,200,Nasirabad Branch 2,"Nasirabad, Chattogram",1671,Kamrul Roy,Staff,Regional,SeZlrcBi,SCcsIh8L
+87,Delta Logistics Holdings,Factory,Both,100087,201,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1672,Rahim Haque,CEO,Main (CEO),4juPxhSt,SCO4pBEC
+87,Delta Logistics Holdings,Factory,Both,100087,201,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1673,Imran Hossain,Manager,Regional,NIgmGHJg,SCO4pBEC
+87,Delta Logistics Holdings,Factory,Both,100087,201,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1674,Jubayer Rahman,Staff,Regional,qYNsDhtj,SCO4pBEC
+87,Delta Logistics Holdings,Factory,Both,100087,201,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1675,Nadia Uddin,Staff,Regional,sISV1qZ7,SCO4pBEC
+87,Delta Logistics Holdings,Factory,Both,100087,202,Khalishpur Branch 2,"Khalishpur, Khulna",1676,Lamia Akter,Manager,Regional,c1rb4WTT,SCO4pBEC
+87,Delta Logistics Holdings,Factory,Both,100087,202,Khalishpur Branch 2,"Khalishpur, Khulna",1677,Arman Akter,Staff,Regional,ro1juB57,SCO4pBEC
+87,Delta Logistics Holdings,Factory,Both,100087,202,Khalishpur Branch 2,"Khalishpur, Khulna",1678,Jubayer Akter,Staff,Regional,lklSeKmz,SCO4pBEC
+88,Padma Retail Ltd.,Retail,Receiver,100088,203,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1679,Rahim Karim,CEO,Main (CEO),IZoqjn92,SC4AYJzk
+88,Padma Retail Ltd.,Retail,Receiver,100088,203,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1680,Tarek Islam,Manager,Regional,Y9le5XiD,SC4AYJzk
+88,Padma Retail Ltd.,Retail,Receiver,100088,203,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1681,Arnab Haque,Staff,Regional,wpqgUvoa,SC4AYJzk
+88,Padma Retail Ltd.,Retail,Receiver,100088,203,Gazipur Sadar Main Branch,"Gazipur Sadar, Gazipur",1682,Mahmud Chowdhury,Staff,Regional,a2Hlzmi3,SC4AYJzk
+88,Padma Retail Ltd.,Retail,Receiver,100088,204,Banani Branch 2,"Banani, Dhaka",1683,Maliha Bhuiyan,Manager,Regional,6USvXrQT,SC4AYJzk
+88,Padma Retail Ltd.,Retail,Receiver,100088,204,Banani Branch 2,"Banani, Dhaka",1684,Sabina Ahmed,Staff,Regional,TXVxtWHQ,SC4AYJzk
+88,Padma Retail Ltd.,Retail,Receiver,100088,204,Banani Branch 2,"Banani, Dhaka",1685,Sumaiya Mahmud,Staff,Regional,BM6sM8Zc,SC4AYJzk
+88,Padma Retail Ltd.,Retail,Receiver,100088,205,Mirpur-10 Branch 3,"Mirpur-10, Dhaka",1686,Emon Rahman,Manager,Regional,zIs1iQ1b,SC4AYJzk
+88,Padma Retail Ltd.,Retail,Receiver,100088,205,Mirpur-10 Branch 3,"Mirpur-10, Dhaka",1687,Shamin Siddiqui,Staff,Regional,sY9Hjzq4,SC4AYJzk
+88,Padma Retail Ltd.,Retail,Receiver,100088,205,Mirpur-10 Branch 3,"Mirpur-10, Dhaka",1688,Tania Siddiqui,Staff,Regional,8RnVMOi4,SC4AYJzk
+89,Horizon Fashion Group,Hospitality,Supplier,100089,206,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1689,Shamin Sarker,CEO,Main (CEO),OkJWdR0z,SCinD3Vs
+89,Horizon Fashion Group,Hospitality,Supplier,100089,206,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1690,Imran Haque,Manager,Regional,XyUgkVZO,SCinD3Vs
+89,Horizon Fashion Group,Hospitality,Supplier,100089,206,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1691,Hasib Hossain,Staff,Regional,FFT3j1vI,SCinD3Vs
+89,Horizon Fashion Group,Hospitality,Supplier,100089,206,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1692,Sajid Roy,Staff,Regional,rXusXLJo,SCinD3Vs
+90,Vertex Hospitality Network,Factory,Both,100090,207,Banani Main Branch,"Banani, Dhaka",1693,Ashik Akter,CEO,Main (CEO),YPnFby3U,SCbaCrx8
+90,Vertex Hospitality Network,Factory,Both,100090,207,Banani Main Branch,"Banani, Dhaka",1694,Sadia Haque,Manager,Regional,R27Hbjuo,SCbaCrx8
+90,Vertex Hospitality Network,Factory,Both,100090,207,Banani Main Branch,"Banani, Dhaka",1695,Shuvo Bhuiyan,Staff,Regional,WdENDTZL,SCbaCrx8
+90,Vertex Hospitality Network,Factory,Both,100090,207,Banani Main Branch,"Banani, Dhaka",1696,Sumaiya Sarker,Staff,Regional,tFFCtqUC,SCbaCrx8
+91,Jamuna Exports Network,Retail,Receiver,100091,208,Agrabad Main Branch,"Agrabad, Chattogram",1697,Tanvir Karim,CEO,Main (CEO),1nlDGh6G,SC49UQWs
+91,Jamuna Exports Network,Retail,Receiver,100091,208,Agrabad Main Branch,"Agrabad, Chattogram",1698,Rafiq Akter,Manager,Regional,NZeD0qAF,SC49UQWs
+91,Jamuna Exports Network,Retail,Receiver,100091,208,Agrabad Main Branch,"Agrabad, Chattogram",1699,Emon Chowdhury,Staff,Regional,1voADzqX,SC49UQWs
+91,Jamuna Exports Network,Retail,Receiver,100091,208,Agrabad Main Branch,"Agrabad, Chattogram",1700,Rashed Akter,Staff,Regional,thCUXZFZ,SC49UQWs
+91,Jamuna Exports Network,Retail,Receiver,100091,209,Tejgaon Branch 2,"Tejgaon, Dhaka",1701,Mim Sarker,Manager,Regional,lNfalyVH,SC49UQWs
+91,Jamuna Exports Network,Retail,Receiver,100091,209,Tejgaon Branch 2,"Tejgaon, Dhaka",1702,Mim Islam,Staff,Regional,oE21Ef22,SC49UQWs
+91,Jamuna Exports Network,Retail,Receiver,100091,209,Tejgaon Branch 2,"Tejgaon, Dhaka",1703,Emon Talukder,Staff,Regional,rdjegwML,SC49UQWs
+92,Eastern Resorts Group,Hospitality,Supplier,100092,210,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1704,Maliha Hossain,CEO,Main (CEO),WA0sOzsC,SCx897Kj
+92,Eastern Resorts Group,Hospitality,Supplier,100092,210,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1705,Sharmin Siddiqui,Manager,Regional,s84v5COJ,SCx897Kj
+92,Eastern Resorts Group,Hospitality,Supplier,100092,210,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1706,Zarin Siddiqui,Staff,Regional,uYtNvy7K,SCx897Kj
+92,Eastern Resorts Group,Hospitality,Supplier,100092,210,Gulshan-1 Main Branch,"Gulshan-1, Dhaka",1707,Nusrat Sarker,Staff,Regional,sOFtCW7i,SCx897Kj
+92,Eastern Resorts Group,Hospitality,Supplier,100092,211,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1708,Rafiq Karim,Manager,Regional,PPn8lX3S,SCx897Kj
+92,Eastern Resorts Group,Hospitality,Supplier,100092,211,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1709,Zarin Roy,Staff,Regional,37Tz3aSd,SCx897Kj
+92,Eastern Resorts Group,Hospitality,Supplier,100092,211,Uttara Sector-7 Branch 2,"Uttara Sector-7, Dhaka",1710,Imran Hossain,Staff,Regional,1WBSiUHe,SCx897Kj
+93,Sundarban Textiles Co.,Factory,Both,100093,212,Banani Main Branch,"Banani, Dhaka",1711,Rifat Alam,CEO,Main (CEO),hFhkyxNf,SC6Pm1Em
+93,Sundarban Textiles Co.,Factory,Both,100093,212,Banani Main Branch,"Banani, Dhaka",1712,Nadia Ahmed,Manager,Regional,qn3ARrT8,SC6Pm1Em
+93,Sundarban Textiles Co.,Factory,Both,100093,212,Banani Main Branch,"Banani, Dhaka",1713,Sharmin Chowdhury,Staff,Regional,r4qtt88D,SC6Pm1Em
+93,Sundarban Textiles Co.,Factory,Both,100093,212,Banani Main Branch,"Banani, Dhaka",1714,Jubayer Ahmed,Staff,Regional,321ju1XX,SC6Pm1Em
+94,Delta Exports Co.,Retail,Receiver,100094,213,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1715,Tasnim Ahmed,CEO,Main (CEO),w74tRwdA,SCLNxO8h
+94,Delta Exports Co.,Retail,Receiver,100094,213,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1716,Sadia Hasan,Manager,Regional,vdxiQeUw,SCLNxO8h
+94,Delta Exports Co.,Retail,Receiver,100094,213,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1717,Tanvir Roy,Staff,Regional,vv57akBB,SCLNxO8h
+94,Delta Exports Co.,Retail,Receiver,100094,213,Shaheb Bazar Main Branch,"Shaheb Bazar, Rajshahi",1718,Sadia Khan,Staff,Regional,P5b1p4T6,SCLNxO8h
+95,Sterling Fashion Solutions,Hospitality,Supplier,100095,214,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1719,Nabila Mahmud,CEO,Main (CEO),X5aZsGsj,SC7Vqkbe
+95,Sterling Fashion Solutions,Hospitality,Supplier,100095,214,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1720,Sabina Talukder,Manager,Regional,JflUx2wo,SC7Vqkbe
+95,Sterling Fashion Solutions,Hospitality,Supplier,100095,214,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1721,Kamrul Akter,Staff,Regional,TOsTOXlP,SC7Vqkbe
+95,Sterling Fashion Solutions,Hospitality,Supplier,100095,214,Cumilla Sadar Main Branch,"Cumilla Sadar, Cumilla",1722,Arnab Karim,Staff,Regional,fPoCmWCy,SC7Vqkbe
+95,Sterling Fashion Solutions,Hospitality,Supplier,100095,215,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1723,Rifat Haque,Manager,Regional,29curQQE,SC7Vqkbe
+95,Sterling Fashion Solutions,Hospitality,Supplier,100095,215,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1724,Sadia Chowdhury,Staff,Regional,2USDkNXw,SC7Vqkbe
+95,Sterling Fashion Solutions,Hospitality,Supplier,100095,215,Gulshan-1 Branch 2,"Gulshan-1, Dhaka",1725,Shakib Sarker,Staff,Regional,MzpqxvUO,SC7Vqkbe
+95,Sterling Fashion Solutions,Hospitality,Supplier,100095,216,Mirpur-10 Branch 3,"Mirpur-10, Dhaka",1726,Ashik Hasan,Manager,Regional,2qHzaxt2,SC7Vqkbe
+95,Sterling Fashion Solutions,Hospitality,Supplier,100095,216,Mirpur-10 Branch 3,"Mirpur-10, Dhaka",1727,Lamia Das,Staff,Regional,RrvHjlsY,SC7Vqkbe
+95,Sterling Fashion Solutions,Hospitality,Supplier,100095,216,Mirpur-10 Branch 3,"Mirpur-10, Dhaka",1728,Shamin Alam,Staff,Regional,fnRkhhWC,SC7Vqkbe
+96,Sterling Pharma Ltd.,Factory,Both,100096,217,Motijheel Main Branch,"Motijheel, Dhaka",1729,Tania Hossain,CEO,Main (CEO),FgzGSANO,SCX9a8Mm
+96,Sterling Pharma Ltd.,Factory,Both,100096,217,Motijheel Main Branch,"Motijheel, Dhaka",1730,Rashed Alam,Manager,Regional,s5y7fFeA,SCX9a8Mm
+96,Sterling Pharma Ltd.,Factory,Both,100096,217,Motijheel Main Branch,"Motijheel, Dhaka",1731,Arman Mahmud,Staff,Regional,JrtBdqAc,SCX9a8Mm
+96,Sterling Pharma Ltd.,Factory,Both,100096,217,Motijheel Main Branch,"Motijheel, Dhaka",1732,Sabina Siddiqui,Staff,Regional,Jaz4ciSb,SCX9a8Mm
+97,Northern Industries Network,Retail,Receiver,100097,218,Agrabad Main Branch,"Agrabad, Chattogram",1733,Tarek Akter,CEO,Main (CEO),tKp2eWyW,SCGZ6lTf
+97,Northern Industries Network,Retail,Receiver,100097,218,Agrabad Main Branch,"Agrabad, Chattogram",1734,Shakib Jahan,Manager,Regional,0eNjKDmK,SCGZ6lTf
+97,Northern Industries Network,Retail,Receiver,100097,218,Agrabad Main Branch,"Agrabad, Chattogram",1735,Nabila Chowdhury,Staff,Regional,YkbQR4SA,SCGZ6lTf
+97,Northern Industries Network,Retail,Receiver,100097,218,Agrabad Main Branch,"Agrabad, Chattogram",1736,Rashed Hasan,Staff,Regional,tmZlLGuq,SCGZ6lTf
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,219,Tejgaon Main Branch,"Tejgaon, Dhaka",1737,Sharmin Akter,CEO,Main (CEO),oOOZe6Uh,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,219,Tejgaon Main Branch,"Tejgaon, Dhaka",1738,Sajid Alam,Manager,Regional,RZentZy8,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,219,Tejgaon Main Branch,"Tejgaon, Dhaka",1739,Rashed Uddin,Staff,Regional,U5KVvaQQ,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,219,Tejgaon Main Branch,"Tejgaon, Dhaka",1740,Sharmin Ahmed,Staff,Regional,u6479ulz,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,220,Zindabazar Branch 2,"Zindabazar, Sylhet",1741,Naim Mahmud,Manager,Regional,0sYSFGWw,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,220,Zindabazar Branch 2,"Zindabazar, Sylhet",1742,Tarek Islam,Staff,Regional,Y7OBPRWm,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,220,Zindabazar Branch 2,"Zindabazar, Sylhet",1743,Sabina Ahmed,Staff,Regional,3yXxWiSB,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,221,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1744,Nadia Jahan,Manager,Regional,V2TPqdpv,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,221,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1745,Rafiq Jahan,Staff,Regional,uwd8qkSf,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,221,Marine Drive Branch 3,"Marine Drive, Coxs Bazar",1746,Farhana Das,Staff,Regional,yAuLHOtS,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,222,Mymensingh Sadar Branch 4,"Mymensingh Sadar, Mymensingh",1747,Hasib Jahan,Manager,Regional,l3acWlKc,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,222,Mymensingh Sadar Branch 4,"Mymensingh Sadar, Mymensingh",1748,Sadia Rahman,Staff,Regional,Vzu3PaRP,SCjyBXGo
+98,Prime Agro Enterprises,Hospitality,Supplier,100098,222,Mymensingh Sadar Branch 4,"Mymensingh Sadar, Mymensingh",1749,Sajid Talukder,Staff,Regional,zXaTyVqy,SCjyBXGo
+99,Sterling Fashion Ltd.,Factory,Both,100099,223,Khalishpur Main Branch,"Khalishpur, Khulna",1750,Hasib Roy,CEO,Main (CEO),UjJMb8um,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,223,Khalishpur Main Branch,"Khalishpur, Khulna",1751,Sabina Chowdhury,Manager,Regional,XkJlNgbg,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,223,Khalishpur Main Branch,"Khalishpur, Khulna",1752,Fatin Chowdhury,Staff,Regional,9A5uaksb,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,223,Khalishpur Main Branch,"Khalishpur, Khulna",1753,Fariha Chowdhury,Staff,Regional,chL6Fkaj,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,224,Banani Branch 2,"Banani, Dhaka",1754,Sharmin Haque,Manager,Regional,sRjtHzMS,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,224,Banani Branch 2,"Banani, Dhaka",1755,Mim Alam,Staff,Regional,aQewMyih,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,224,Banani Branch 2,"Banani, Dhaka",1756,Fahim Akter,Staff,Regional,shsicQDQ,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,225,Mymensingh Sadar Branch 3,"Mymensingh Sadar, Mymensingh",1757,Emon Khan,Manager,Regional,qOhPqcYe,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,225,Mymensingh Sadar Branch 3,"Mymensingh Sadar, Mymensingh",1758,Farhana Mahmud,Staff,Regional,7Y5DQeGQ,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,225,Mymensingh Sadar Branch 3,"Mymensingh Sadar, Mymensingh",1759,Arnab Sarker,Staff,Regional,THkC66ci,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,226,Gazipur Sadar Branch 4,"Gazipur Sadar, Gazipur",1760,Anika Talukder,Manager,Regional,96sgAn2b,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,226,Gazipur Sadar Branch 4,"Gazipur Sadar, Gazipur",1761,Ashik Mahmud,Staff,Regional,0Wsa1VTt,SCsGTmuY
+99,Sterling Fashion Ltd.,Factory,Both,100099,226,Gazipur Sadar Branch 4,"Gazipur Sadar, Gazipur",1762,Imran Talukder,Staff,Regional,83gt92Xy,SCsGTmuY
+100,Northern Exports International,Retail,Receiver,100100,227,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1763,Sajid Sarker,CEO,Main (CEO),RHTzvzTC,SCzXiu1s
+100,Northern Exports International,Retail,Receiver,100100,227,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1764,Sadia Jahan,Manager,Regional,l09OMI6P,SCzXiu1s
+100,Northern Exports International,Retail,Receiver,100100,227,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1765,Fahim Jahan,Staff,Regional,xeiLoGzh,SCzXiu1s
+100,Northern Exports International,Retail,Receiver,100100,227,Dhanmondi Main Branch,"Dhanmondi, Dhaka",1766,Tarek Roy,Staff,Regional,J99YEPD3,SCzXiu1s
+100,Northern Exports International,Retail,Receiver,100100,228,Nasirabad Branch 2,"Nasirabad, Chattogram",1767,Imran Khan,Manager,Regional,XWdXu3qb,SCzXiu1s
+100,Northern Exports International,Retail,Receiver,100100,228,Nasirabad Branch 2,"Nasirabad, Chattogram",1768,Shamin Akter,Staff,Regional,it1w841K,SCzXiu1s
+100,Northern Exports International,Retail,Receiver,100100,228,Nasirabad Branch 2,"Nasirabad, Chattogram",1769,Hasib Akter,Staff,Regional,sDwtcHrS,SCzXiu1s
+101,Beacon Hardware International,Hospitality,Supplier,100101,229,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1770,Tanvir Alam,CEO,Main (CEO),DFlJOBCp,SCpFFgcl
+101,Beacon Hardware International,Hospitality,Supplier,100101,229,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1771,Fariha Akter,Manager,Regional,wSwoy2n4,SCpFFgcl
+101,Beacon Hardware International,Hospitality,Supplier,100101,229,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1772,Rahim Jahan,Staff,Regional,yd3TFdK9,SCpFFgcl
+101,Beacon Hardware International,Hospitality,Supplier,100101,229,Narayanganj Sadar Main Branch,"Narayanganj Sadar, Narayanganj",1773,Emon Hossain,Staff,Regional,Nh9YvgM4,SCpFFgcl
+101,Beacon Hardware International,Hospitality,Supplier,100101,230,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1774,Tania Karim,Manager,Regional,4oQZ3FRD,SCpFFgcl
+101,Beacon Hardware International,Hospitality,Supplier,100101,230,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1775,Jubayer Islam,Staff,Regional,mbwqZiOb,SCpFFgcl
+101,Beacon Hardware International,Hospitality,Supplier,100101,230,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1776,Farhana Mahmud,Staff,Regional,sW1145Nm,SCpFFgcl
+102,Eastern Resorts Solutions,Factory,Both,100102,231,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1777,Karim Akter,CEO,Main (CEO),i2D5beHy,SCYMuN7Y
+102,Eastern Resorts Solutions,Factory,Both,100102,231,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1778,Imran Siddiqui,Manager,Regional,6SrnDzo2,SCYMuN7Y
+102,Eastern Resorts Solutions,Factory,Both,100102,231,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1779,Arman Siddiqui,Staff,Regional,8J8O5nmO,SCYMuN7Y
+102,Eastern Resorts Solutions,Factory,Both,100102,231,Gulshan-2 Main Branch,"Gulshan-2, Dhaka",1780,Nabila Hossain,Staff,Regional,x9mlz7kg,SCYMuN7Y
+102,Eastern Resorts Solutions,Factory,Both,100102,232,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1781,Maliha Talukder,Manager,Regional,YV7I8TD5,SCYMuN7Y
+102,Eastern Resorts Solutions,Factory,Both,100102,232,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1782,Sajid Alam,Staff,Regional,HzTLo2K9,SCYMuN7Y
+102,Eastern Resorts Solutions,Factory,Both,100102,232,Bogura Sadar Branch 2,"Bogura Sadar, Bogura",1783,Tasnim Jahan,Staff,Regional,xEacqhxB,SCYMuN7Y
+103,Dhaka Pharma Solutions,Retail,Receiver,100103,233,Agrabad Main Branch,"Agrabad, Chattogram",1784,Tasnim Talukder,CEO,Main (CEO),ODhDvELH,SCiQ1Mx1
+103,Dhaka Pharma Solutions,Retail,Receiver,100103,233,Agrabad Main Branch,"Agrabad, Chattogram",1785,Hasib Jahan,Manager,Regional,kDUNeNTM,SCiQ1Mx1
+103,Dhaka Pharma Solutions,Retail,Receiver,100103,233,Agrabad Main Branch,"Agrabad, Chattogram",1786,Nabila Talukder,Staff,Regional,sGILRf7D,SCiQ1Mx1
+103,Dhaka Pharma Solutions,Retail,Receiver,100103,233,Agrabad Main Branch,"Agrabad, Chattogram",1787,Sabina Alam,Staff,Regional,3cSORlu1,SCiQ1Mx1
+103,Dhaka Pharma Solutions,Retail,Receiver,100103,234,Cumilla Sadar Branch 2,"Cumilla Sadar, Cumilla",1788,Shamin Jahan,Manager,Regional,gRkl5xhR,SCiQ1Mx1
+103,Dhaka Pharma Solutions,Retail,Receiver,100103,234,Cumilla Sadar Branch 2,"Cumilla Sadar, Cumilla",1789,Hasib Ahmed,Staff,Regional,uo9uaFJw,SCiQ1Mx1
+103,Dhaka Pharma Solutions,Retail,Receiver,100103,234,Cumilla Sadar Branch 2,"Cumilla Sadar, Cumilla",1790,Sumaiya Hossain,Staff,Regional,2CR9DasL,SCiQ1Mx1

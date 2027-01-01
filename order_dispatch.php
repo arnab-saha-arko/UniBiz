@@ -62,6 +62,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if (empty($cart)) {
             $error = "Cannot confirm an empty dispatch order.";
         } else {
+            for ($tx_attempt = 1; ; $tx_attempt++) {
             try {
                 $pdo->beginTransaction();
 
@@ -73,6 +74,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ");
 
                 $verified_lines = [];
+                ksort($cart);
                 foreach ($cart as $line) {
                     $checkStmt->execute([$line['item_id'], $branch_id]);
                     $dbItem = $checkStmt->fetch();
@@ -139,18 +141,24 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 $pdo->commit();
                 $_SESSION['dispatch_cart'] = [];
                 $message = "Order Dispatch DSP-$dispatch_id confirmed! Stock updated.";
+                break;
             } catch (PDOException $e) {
                 if ($pdo->inTransaction()) {
                     $pdo->rollBack();
                 }
+                $err_code = (int)($e->errorInfo[1] ?? 0);
+                if (($err_code === 1213 || $err_code === 1205) && $tx_attempt < 3) { usleep(random_int(50000, 150000)); continue; }
                 error_log('order_dispatch.php: ' . $e->getMessage());
                 $error = "Dispatch failed because of a system error. Nothing was saved.";
+                break;
             } catch (Exception $e) {
                 if ($pdo->inTransaction()) {
                     $pdo->rollBack();
                 }
                 $error = "Dispatch failed: " . $e->getMessage();
+                break;
             }
+        }
         }
     }
 }
